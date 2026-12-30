@@ -111,7 +111,7 @@ def fig_depth(ds, res, cache, out, kf_id=None):
     xx = np.linspace(rs.min(), rs.max(), 10)
     b1.plot(xx, c.a * xx + c.b, "k-", lw=1, label=f"d = {c.a:.2f} r + {c.b:.2f}")
     b1.set_xlabel("network output r at the stereo points"); b1.set_ylabel("stereo disparity d = fB/Z [px]")
-    b1.set_title(f"(d) per-keyframe affine fit: RMSE {c.rmse_px:.2f} px, CV depth error {100 * c.cv_rel_err:.1f} %")
+    b1.set_title(f"(d) affine fit of this keyframe\nRMSE {c.rmse_px:.2f} px, CV depth error {100 * c.cv_rel_err:.1f} %")
     b1.legend(loc="upper left"); b1.grid(alpha=.3)
     b2 = fig.add_axes([0.57, 0.08, 0.41, 0.34])
     ok = [x for x in rows if x["ok"] == "True"]
@@ -119,7 +119,7 @@ def fig_depth(ds, res, cache, out, kf_id=None):
     b2.plot(t, [100 * float(x["cv_rel_err"]) for x in ok], ".", ms=3, color="tab:blue", label="CV rel. depth error [%]")
     b2.plot(t, [float(x["rmse_px"]) for x in ok], ".", ms=3, color="tab:orange", label="disparity RMSE [px]")
     b2.set_xlabel("time [s]"); b2.grid(alpha=.3); b2.legend(loc="upper left")
-    b2.set_title(f"(e) all keyframes: {len(ok)}/{len(rows)} calibrated, median CV error "
+    b2.set_title(f"(e) all keyframes: {len(ok)}/{len(rows)} calibrated\nmedian CV depth error "
                  f"{100 * np.median([float(x['cv_rel_err']) for x in ok]):.1f} %")
     fig.savefig(os.path.join(out, "fig2_depth.png"), dpi=220, bbox_inches="tight"); plt.close(fig)
 
@@ -263,6 +263,22 @@ def fig_maps(ds, res, out):
     fig.savefig(os.path.join(out, "fig6_maps.png"), dpi=220, bbox_inches="tight"); plt.close(fig)
 
 
+# ------------------------------------------------------------------------------ 7
+def fig_viewer_maps(res, out):
+    """3D panel of the viewer screenshots of the original and the optimised map (same viewpoint)."""
+    import matplotlib.image as mpimg
+    names = [("viewer_3_original_map.png", "(a) original map (VIO poses)"),
+             ("viewer_4_optimised_map.png", "(b) optimised map (pose-graph poses)")]
+    fig, ax = plt.subplots(1, 2, figsize=(7.4, 3.0))
+    for a, (fn, title) in zip(ax, names):
+        im = mpimg.imread(os.path.join(res, "media", fn))
+        h, w = im.shape[:2]
+        a.imshow(im[int(0.13 * h):int(0.86 * h), int(0.02 * w):int(0.55 * w)])
+        a.set_title(title); a.axis("off")
+    fig.tight_layout(pad=0.2)
+    fig.savefig(os.path.join(out, "fig7_viewer_maps.png"), dpi=220, bbox_inches="tight"); plt.close(fig)
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--data", required=True)
@@ -280,6 +296,9 @@ def main():
     if "graph" in todo: fig_graph(args.results, out); print("fig4")
     if "traj" in todo: fig_traj(ds, args.results, out); print("fig5")
     if "maps" in todo: fig_maps(ds, args.results, out); print("fig6")
+    if "viewer" in todo or not args.only:
+        if os.path.isfile(os.path.join(args.results, "media", "viewer_4_optimised_map.png")):
+            fig_viewer_maps(args.results, out); print("fig7")
     print("saved to", out)
 
 

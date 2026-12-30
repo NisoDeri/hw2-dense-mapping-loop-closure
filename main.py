@@ -1,10 +1,16 @@
 """
-Visual-Inertial Odometry homework - entry point.
+Homework 1 (VIO) + Homework 2 (dense mapping, loop closure, pose graph) - entry point.
 
-    python main.py run      --data <dataset>      # estimate all frames, save CSVs, evaluate
+Homework 1
+    python main.py run      --data <dataset> --out results/vio   # VIO: estimate all frames, save CSVs, evaluate
     python main.py evaluate --data <dataset>      # re-evaluate saved results/frame_history.csv
     python main.py view   --data <dataset>        # interactive viewer, estimation runs live
     python main.py record --data <dataset>        # headless: render the viewer to a video
+Homework 2
+    python main.py slam          --data <dataset> [--stages vio,keyframes,depth,loops,graph,maps] [--evaluate]
+    python main.py slam-evaluate --data <dataset>  # GT evaluation of both trajectories + map comparison
+    python main.py slam-view     --data <dataset>  # interactive viewer of the HW2 results
+    python main.py slam-record   --data <dataset>  # headless video of the HW2 viewer
 
 Common options:
     --config config/default.yaml   configuration file

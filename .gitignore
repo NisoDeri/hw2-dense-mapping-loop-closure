@@ -13,3 +13,5 @@ mav0/
 # local scratch
 results/_experiments/
 *.zip
+# personal data: student ID numbers for the Moodle copy of the report
+report/student_ids.json
