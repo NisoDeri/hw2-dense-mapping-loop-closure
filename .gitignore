@@ -1,0 +1,15 @@
+# caches / environments
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+cache/
+# dataset and model weights are never committed (see README: retrieval instructions)
+VIO_Homework1_Data/
+mav0/
+*.pt
+*.pth
+*.safetensors
+# local scratch
+results/_experiments/
+*.zip

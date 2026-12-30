@@ -1,0 +1,65 @@
+# Default configuration of the VIO homework pipeline.
+# The dataset path is NOT stored here: pass it with --data (or set data_root below).
+data_root: null
+
+init:
+  static_duration_s: 1.0     # rig is still during the first second (checked in the IMU data)
+
+vo:                          # StereoVisualOdometry (vio/stereo_vo.py, class VOConfig)
+  n_detect: 4000
+  fast_threshold: 10
+  scale_factor: 1.2
+  n_levels: 8
+  grid_rows: 6
+  grid_cols: 8
+  max_per_cell: 30
+  ratio_stereo: 0.8
+  ratio_temporal: 0.8
+  max_hamming: 64
+  max_row_diff: 2.0
+  min_disparity: 1.0
+  max_disparity: 160.0
+  min_depth: 0.3
+  max_depth: 8.0
+  pnp_reproj_err: 1.5
+  pnp_iterations: 300
+  pnp_confidence: 0.999
+  min_inliers: 20
+  max_translation: 0.5
+  max_rotation_deg: 20.0
+  use_keyframes: true
+  kf_min_inliers: 120
+  kf_min_inlier_ratio: 0.5
+  kf_max_translation: 0.5
+  kf_max_rotation_deg: 15.0
+  local_map_keyframes: 3     # match against the points of the last 3 keyframes
+  guided_radius_px: 40.0
+  subpixel: true
+  subpixel_half_window: 5
+  subpixel_search: 3
+
+fusion:                      # KalmanFusion (vio/kalman_fusion.py, class FusionConfig)
+  gravity: 9.81
+  accel_noise_density: null  # null -> measured from the static (vibrating) period
+  gyro_noise_density: null
+  accel_random_walk: 3.0e-3
+  gyro_random_walk: 1.9393e-5
+  init_sigma_p: 0.001
+  init_sigma_v: 0.01
+  init_sigma_rollpitch: 0.05
+  init_sigma_yaw: 0.001
+  init_sigma_ba: 0.3
+  init_sigma_bg: 0.005
+  meas_sigma_p: 0.03
+  meas_sigma_theta_deg: 1.0
+  ref_inliers: 150
+  orientation_mode: yaw      # none | yaw | full
+  chi2_prob: 0.999
+  max_consecutive_rejections: 10
+
+experiment:
+  camera_dropout: []         # e.g. [[40, 42], [80, 85]]: no EKF camera update in these windows [s]
+
+evaluation:
+  rpe_delta_s: 1.0           # RPE interval [s]
+  rpe_delta_m: 5.0           # RPE over a fixed travelled distance [m]
