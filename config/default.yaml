@@ -63,3 +63,74 @@ experiment:
 evaluation:
   rpe_delta_s: 1.0           # RPE interval [s]
   rpe_delta_m: 5.0           # RPE over a fixed travelled distance [m]
+
+# =====================================================================================
+# Homework 2: keyframes, AI depth, dense mapping, loop closure, pose graph
+# =====================================================================================
+keyframes:                   # KeyframeManager (slam/keyframes.py) on the Fusion (EKF) poses
+  max_translation_m: 0.30    # new keyframe after 30 cm ...
+  max_rotation_deg: 15.0     # ... or 15 deg of rotation ...
+  max_interval_s: 2.0        # ... or 2 s (temporal fallback while hovering)
+  require_tracking: true     # only frames with successful visual tracking
+
+depth:                       # DepthEstimator + StereoDepthCalibrator (slam/depth.py)
+  model: depth-anything/Depth-Anything-V2-Base-hf   # HF checkpoint, downloaded automatically
+  device: auto               # cuda if available
+  input_short_side: 518      # network input: short side 518 px, multiples of 14
+  ransac_thresh_px: 1.0      # inlier threshold of the disparity fit d = a r + b
+  ransac_iterations: 300
+  min_calib_points: 60       # stereo points needed to calibrate a keyframe
+  min_inlier_ratio: 0.5
+  min_depth: 0.3             # [m]
+  max_depth: 6.0             # [m] room-scale scene
+  max_rel_depth_std: 0.10    # uncertainty cut sigma_D/D = D sigma_d/(f B) <= 10 %
+  edge_log_threshold: 0.05   # flying-pixel filter on |log D| jumps between neighbours
+  border_px: 8
+  pixel_stride: 3            # back-project every 3rd pixel in u and v
+
+mapping:                     # DenseMapper (slam/dense_mapper.py), same for both maps
+  voxel_size: 0.03           # [m]
+  sor_neighbors: 20          # statistical outlier removal
+  sor_std_ratio: 2.0
+
+loops:                       # LoopClosureDetector (slam/loop_closure.py)
+  min_time_gap_s: 15.0       # exclude temporally nearby keyframes
+  orb_top_k: 3               # ORB/Hamming retrieval (baseline)
+  min_orb_score: 25
+  learned_top_k: 3           # DINOv2 global-descriptor retrieval (supplement); 0 = off
+  min_learned_sim: 0.80
+  ratio: 0.8                 # Lowe ratio test
+  max_hamming: 64            # of 256 bits
+  min_matches: 30
+  pnp_reproj_err: 2.0        # RANSAC threshold [px]
+  pnp_iterations: 1000
+  pnp_confidence: 0.999
+  min_inliers: 40
+  min_inlier_ratio: 0.30
+  max_rmse_px: 1.2
+  min_coverage_cells: 6      # inliers must occupy >= 6 cells of a 4x6 grid
+  max_translation_m: 3.0     # plausible relative motion between the two keyframes
+  max_rotation_deg: 60.0
+  max_two_way_trans_m: 0.05  # forward/backward PnP consistency
+  max_two_way_rot_deg: 1.0
+  max_drift_trans_m: 1.0     # loop vs VIO relative pose (accumulated drift must be smaller)
+  max_drift_rot_deg: 10.0
+  max_loops_per_keyframe: 2
+  cov_inflation: 3.0         # factor noise = 3 x PnP Gauss-Newton sigma ...
+  sigma_rot_floor_deg: 0.2   # ... but at least 0.2 deg
+  sigma_trans_floor_m: 0.02  # ... and 2 cm
+
+graph:                       # PoseGraph + PoseGraphOptimizer (slam/pose_graph.py)
+  # odometry noise densities (random walk), per 50 ms frame: x sqrt(0.05) = 0.056 deg, 4.5 mm.
+  # GT-free: rounded from the loop-vs-VIO discrepancy estimate in results/loops/loop_summary.json
+  odo_sigma_rot_deg_per_sqrt_s: 0.25
+  odo_sigma_trans_m_per_sqrt_s: 0.02
+  prior_sigma_rot_deg: 0.001
+  prior_sigma_trans_m: 0.0001
+  loop_huber_k: 3.0                     # Huber threshold on the Mahalanobis distance
+  loop_reject_chi2: 22.46               # chi2(6 dof, 99.9 %): switch off + re-optimise
+  max_iterations: 100
+  lambda_init: 1.0e-4
+
+slam_evaluation:
+  rpe_deltas_s: [1.0, 10.0]

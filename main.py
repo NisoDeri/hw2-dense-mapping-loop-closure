@@ -104,6 +104,29 @@ def cmd_view(args, record=False):
         v.show()
 
 
+def cmd_slam(args):
+    """Homework 2 stages (keyframes, depth, loops, graph, maps), optionally the HW1 VIO first."""
+    from slam.pipeline import SlamPipeline
+    cfg = load_config(args.config, args.set)
+    ds = _dataset(args, cfg)
+    stages = [s for s in args.stages.split(",") if s]
+    if "vio" in stages:
+        stages.remove("vio")
+        a = argparse.Namespace(**vars(args)); a.out = os.path.join(args.out, "vio"); a.no_eval = False
+        cmd_run(a)
+    SlamPipeline(ds, cfg, args.out, args.cache).run(stages)
+    if args.evaluate:
+        cmd_slam_evaluate(args)
+
+
+def cmd_slam_evaluate(args):
+    """Ground-truth evaluation of the VIO and optimised trajectories + map comparison."""
+    from slam.evaluation import run_evaluation
+    cfg = load_config(args.config, args.set)
+    ds = _dataset(args, cfg)
+    run_evaluation(ds, cfg, args.out, cache=getattr(args, "cache", "cache"))
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     sub = ap.add_subparsers(dest="cmd", required=True)
@@ -117,8 +140,15 @@ def main():
     a.add_argument("--video", default="results/demo.mp4")
     a.add_argument("--every", type=int, default=2, help="render every N-th frame")
     a.add_argument("--fps", type=int, default=20)
+    a = sub.add_parser("slam", help="HW2: keyframes, AI depth, loops, pose graph, dense maps"); _common(a)
+    a.add_argument("--stages", default="keyframes,depth,loops,graph,maps",
+                   help="comma-separated subset of vio,keyframes,depth,loops,graph,maps")
+    a.add_argument("--cache", default="cache", help="folder for depth maps / features (not submitted)")
+    a.add_argument("--evaluate", action="store_true", help="run slam-evaluate afterwards")
+    a = sub.add_parser("slam-evaluate", help="HW2: GT evaluation of both trajectories + map comparison"); _common(a)
+    a.add_argument("--cache", default="cache")
     args = ap.parse_args()
-    {"run": cmd_run, "evaluate": cmd_evaluate, "view": cmd_view, "record": lambda a: cmd_view(a, record=True)}[args.cmd](args)
+    {"slam": cmd_slam, "slam-evaluate": cmd_slam_evaluate, "run": cmd_run, "evaluate": cmd_evaluate, "view": cmd_view, "record": lambda a: cmd_view(a, record=True)}[args.cmd](args)
 
 
 if __name__ == "__main__":
