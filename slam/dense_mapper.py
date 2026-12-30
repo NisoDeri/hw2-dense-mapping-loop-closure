@@ -90,9 +90,10 @@ class DenseMapper:
 
     @staticmethod
     def save_ply(pcd, path: str):
-        import open3d as o3d
+        """Binary PLY (x, y, z float32 + grey value as RGB); NumPy writer, see ply_io.py."""
+        from .ply_io import write_ply
         os.makedirs(os.path.dirname(path) or ".", exist_ok=True)
-        o3d.io.write_point_cloud(path, pcd, write_ascii=False, compressed=False)
+        write_ply(path, np.asarray(pcd.points), np.asarray(pcd.colors))
 
     # --------------------------------------------------------------- cache io
     @staticmethod

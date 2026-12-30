@@ -1,0 +1,21 @@
+{
+  "original": {
+    "keyframes": 195,
+    "raw_points": 7254442,
+    "after_voxel": 1349042,
+    "after_outlier_removal": 1291468,
+    "voxel_size_m": 0.03
+  },
+  "optimized": {
+    "keyframes": 195,
+    "raw_points": 7254442,
+    "after_voxel": 1197004,
+    "after_outlier_removal": 1147801,
+    "voxel_size_m": 0.03
+  },
+  "config": {
+    "voxel_size": 0.03,
+    "sor_neighbors": 20,
+    "sor_std_ratio": 2.0
+  }
+}

@@ -1,0 +1,135 @@
+{
+  "trajectories": {
+    "vio": {
+      "frames": 2912,
+      "frames_with_gt": 2871,
+      "coverage_frames": 0.9859203296703297,
+      "coverage_time": 0.9859154929577464,
+      "ATE_RMSE_m": 0.1470050331429492,
+      "mean_err_m": 0.13190498203559065,
+      "median_err_m": 0.1382197947289046,
+      "max_err_m": 0.2613777385772007,
+      "final_err_m": 0.24759964644083793,
+      "orientation_rmse_deg": 6.464813669247271,
+      "orientation_mean_deg": 6.232430014615491,
+      "RPE": {
+        "1s": {
+          "body_trans_rmse_m": 0.04783590723888133,
+          "body_rot_rmse_deg": 0.4803819201806373,
+          "world_trans_rmse_m": 0.02481336389858364,
+          "world_rot_rmse_deg": 0.9663404492334653,
+          "pairs": 2851
+        },
+        "10s": {
+          "body_trans_rmse_m": 0.26480226515874533,
+          "body_rot_rmse_deg": 3.33253527560923,
+          "world_trans_rmse_m": 0.11335698333730627,
+          "world_rot_rmse_deg": 4.509924662119281,
+          "pairs": 2671
+        }
+      },
+      "path_length_m": 57.63955932461484
+    },
+    "optimized": {
+      "frames": 2912,
+      "frames_with_gt": 2871,
+      "coverage_frames": 0.9859203296703297,
+      "coverage_time": 0.9859154929577464,
+      "ATE_RMSE_m": 0.04937293788862242,
+      "mean_err_m": 0.044661247829469376,
+      "median_err_m": 0.040276351976600545,
+      "max_err_m": 0.15103460851282033,
+      "final_err_m": 0.11561231751616545,
+      "orientation_rmse_deg": 5.694110241524428,
+      "orientation_mean_deg": 5.660696176366076,
+      "RPE": {
+        "1s": {
+          "body_trans_rmse_m": 0.04669110022561432,
+          "body_rot_rmse_deg": 0.4765978184689731,
+          "world_trans_rmse_m": 0.02101283691253056,
+          "world_rot_rmse_deg": 0.5802164678526325,
+          "pairs": 2851
+        },
+        "10s": {
+          "body_trans_rmse_m": 0.25906853605979124,
+          "body_rot_rmse_deg": 3.2968018954296476,
+          "world_trans_rmse_m": 0.07752515377843124,
+          "world_rot_rmse_deg": 1.9141877575455493,
+          "pairs": 2671
+        }
+      },
+      "path_length_m": 57.66460820240994
+    }
+  },
+  "maps": {
+    "point_counts": {
+      "original": {
+        "keyframes": 195,
+        "raw_points": 7254442,
+        "after_voxel": 1349042,
+        "after_outlier_removal": 1291468,
+        "voxel_size_m": 0.03
+      },
+      "optimized": {
+        "keyframes": 195,
+        "raw_points": 7254442,
+        "after_voxel": 1197004,
+        "after_outlier_removal": 1147801,
+        "voxel_size_m": 0.03
+      }
+    },
+    "occupied_voxels_5cm": {
+      "original": 380822,
+      "optimized": 343162
+    },
+    "occupied_voxels_10cm": {
+      "original": 69559,
+      "optimized": 64357
+    },
+    "revisit_alignment": {
+      "original": {
+        "loops_evaluated": 65,
+        "median_of_median_nn_m": 0.0774688366203004,
+        "mean_of_median_nn_m": 0.07573950023166957,
+        "mean_fraction_within_3cm": 0.15897754929282798
+      },
+      "optimized": {
+        "loops_evaluated": 65,
+        "median_of_median_nn_m": 0.049103341164506646,
+        "mean_of_median_nn_m": 0.053842538252054685,
+        "mean_fraction_within_3cm": 0.2970953190412515
+      }
+    },
+    "reference_scan": {
+      "points_2cm": 820967,
+      "crop_lo": [
+        -5.27288,
+        -5.488034,
+        -0.585328
+      ],
+      "crop_hi": [
+        5.109437,
+        6.304482,
+        4.388413
+      ],
+      "original": {
+        "median_m": 0.11596288980494718,
+        "mean_m": 0.1541129742076788,
+        "rmse_trunc_0.3m": 0.1656510262746168,
+        "within_5cm": 0.23281490520864628,
+        "within_10cm": 0.44189170773104713,
+        "p90_m": 0.32700950135863127,
+        "completeness_10cm_of_observed": 0.8102295581759587
+      },
+      "optimized": {
+        "median_m": 0.08255382648074816,
+        "mean_m": 0.12795026144024527,
+        "rmse_trunc_0.3m": 0.1450534607674207,
+        "within_5cm": 0.3281291791869845,
+        "within_10cm": 0.5719406064291632,
+        "p90_m": 0.28962091408025,
+        "completeness_10cm_of_observed": 0.8806654345436482
+      }
+    }
+  }
+}

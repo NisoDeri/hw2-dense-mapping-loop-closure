@@ -1,0 +1,801 @@
+kf_i,kf_j,retrieval,orb_score,learned_sim,accepted,reason,n_matches,n_inliers,inlier_ratio,rmse_px,coverage_cells,rel_trans_m,rel_rot_deg,two_way_trans_m,two_way_rot_deg,drift_trans_m,drift_rot_deg,inverse_trans_m,sigma_rot_deg,sigma_trans_m
+0,13,learned,6,0.958422,False,too few descriptor matches,4,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+0,14,learned,6,0.962535,False,too few descriptor matches,4,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+1,14,learned,2,0.962507,False,too few descriptor matches,2,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+0,15,learned,8,0.968558,False,too few descriptor matches,7,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+1,15,learned,4,0.968264,False,too few descriptor matches,4,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+0,16,learned,9,0.968627,False,too few descriptor matches,6,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+1,16,learned,8,0.968326,False,too few descriptor matches,5,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+0,17,learned,7,0.968593,False,too few descriptor matches,6,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+1,17,learned,4,0.968329,False,too few descriptor matches,3,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+2,17,learned,4,0.968822,False,too few descriptor matches,3,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+0,18,learned,4,0.97034,False,too few descriptor matches,3,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+1,18,learned,3,0.970241,False,too few descriptor matches,2,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+2,18,learned,4,0.970516,False,too few descriptor matches,4,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+0,19,learned,8,0.965791,False,too few descriptor matches,6,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+1,19,learned,10,0.965855,False,too few descriptor matches,8,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+2,19,learned,8,0.965895,False,too few descriptor matches,6,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+0,20,learned,5,0.957863,False,too few descriptor matches,4,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+1,20,learned,6,0.957752,False,too few descriptor matches,5,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+2,20,learned,0,0.957888,False,too few descriptor matches,0,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+0,21,learned,6,0.957679,False,too few descriptor matches,6,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+1,21,learned,5,0.957509,False,too few descriptor matches,5,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+2,21,learned,7,0.95796,False,too few descriptor matches,7,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+0,22,learned,11,0.951995,False,too few descriptor matches,7,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+1,22,learned,10,0.951651,False,too few descriptor matches,8,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+2,22,learned,5,0.952332,False,too few descriptor matches,4,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+0,23,learned,4,0.958076,False,too few descriptor matches,3,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+1,23,learned,3,0.957661,False,too few descriptor matches,2,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+2,23,learned,6,0.958581,False,too few descriptor matches,6,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+1,24,learned,6,0.969943,False,too few descriptor matches,6,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+2,24,learned,8,0.970256,False,too few descriptor matches,8,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+5,24,learned,5,0.974539,False,too few descriptor matches,5,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+2,25,learned,4,0.976583,False,too few descriptor matches,3,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+5,25,learned,11,0.976915,False,too few descriptor matches,9,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+6,25,learned,5,0.981412,False,too few descriptor matches,5,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+5,26,learned,4,0.980547,False,too few descriptor matches,4,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+6,26,learned,12,0.985575,False,too few descriptor matches,11,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+7,26,learned,9,0.988972,False,too few descriptor matches,9,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+6,27,learned,8,0.984208,False,too few descriptor matches,8,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+7,27,learned,9,0.987496,False,too few descriptor matches,8,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+8,27,learned,11,0.988434,False,too few descriptor matches,10,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+6,28,learned,8,0.979459,False,too few descriptor matches,7,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+7,28,learned,11,0.98231,False,too few descriptor matches,9,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+8,28,learned,8,0.981722,False,too few descriptor matches,7,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+5,29,learned,3,0.981602,False,too few descriptor matches,3,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+6,29,learned,12,0.982836,False,too few descriptor matches,10,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+7,29,learned,9,0.983179,False,too few descriptor matches,6,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+7,30,learned,9,0.983217,False,too few descriptor matches,8,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+8,30,learned,16,0.982474,False,too few descriptor matches,13,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+10,30,learned,11,0.984522,False,too few descriptor matches,7,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+7,31,learned,10,0.982789,False,too few descriptor matches,8,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+8,31,learned,17,0.981736,False,too few descriptor matches,13,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+10,31,learned,11,0.982279,False,too few descriptor matches,7,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+6,32,learned,13,0.976953,False,too few descriptor matches,10,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+7,32,learned,5,0.977662,False,too few descriptor matches,4,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+10,32,learned,7,0.975109,False,too few descriptor matches,5,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+5,33,learned,9,0.973893,False,too few descriptor matches,6,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+6,33,learned,11,0.976596,False,too few descriptor matches,7,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+7,33,learned,4,0.974739,False,too few descriptor matches,3,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+5,34,learned,1,0.9681,False,too few descriptor matches,0,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+6,34,learned,8,0.972455,False,too few descriptor matches,4,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+7,34,learned,0,0.971589,False,too few descriptor matches,0,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+6,35,learned,5,0.97219,False,too few descriptor matches,4,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+7,35,learned,9,0.972084,False,too few descriptor matches,7,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+15,35,learned,16,0.974029,False,too few descriptor matches,13,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+7,36,learned,10,0.978221,False,too few descriptor matches,8,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+12,36,learned,14,0.977832,False,too few descriptor matches,11,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+15,36,learned,13,0.97828,False,too few descriptor matches,8,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+7,37,learned,9,0.984375,False,too few descriptor matches,8,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+8,37,learned,21,0.984423,False,too few descriptor matches,16,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+10,37,learned,4,0.984799,False,too few descriptor matches,3,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+8,38,learned,6,0.988649,False,too few descriptor matches,4,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+9,38,learned,10,0.989157,False,too few descriptor matches,9,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+10,38,learned,5,0.990644,False,too few descriptor matches,5,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+7,39,learned,6,0.988926,False,too few descriptor matches,6,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+9,39,learned,11,0.989264,False,too few descriptor matches,11,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+10,39,learned,3,0.98975,False,too few descriptor matches,2,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+7,40,learned,9,0.983769,False,too few descriptor matches,9,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+8,40,learned,9,0.983599,False,too few descriptor matches,7,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+22,40,learned,14,0.985212,False,too few descriptor matches,13,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+21,41,learned,14,0.980293,False,too few descriptor matches,11,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+22,41,learned,17,0.984954,False,too few descriptor matches,13,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+23,41,learned,13,0.987592,False,too few descriptor matches,10,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+21,42,learned,10,0.975825,False,too few descriptor matches,8,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+22,42,learned,13,0.980568,False,too few descriptor matches,11,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+23,42,learned,10,0.979683,False,too few descriptor matches,7,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+21,43,learned,14,0.965093,False,too few descriptor matches,10,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+22,43,learned,14,0.972324,False,too few descriptor matches,9,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+23,43,learned,19,0.969034,False,too few descriptor matches,13,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+20,44,learned,10,0.966159,False,too few descriptor matches,6,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+21,44,learned,5,0.964735,False,too few descriptor matches,4,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+22,44,learned,18,0.968776,False,too few descriptor matches,16,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+21,45,learned,15,0.969263,False,too few descriptor matches,8,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+22,45,learned,12,0.973567,False,too few descriptor matches,9,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+23,45,learned,11,0.97081,False,too few descriptor matches,8,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+18,46,orb,25,0.953083,False,too few descriptor matches,17,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+21,46,learned,22,0.971756,False,too few descriptor matches,18,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+22,46,learned,23,0.974366,False,too few descriptor matches,18,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+23,46,learned,18,0.969963,False,too few descriptor matches,16,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+19,47,orb,33,0.966915,False,too few descriptor matches,29,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+20,47,orb+learned,35,0.976681,False,too few descriptor matches,23,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+21,47,learned,24,0.980932,False,too few descriptor matches,23,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+22,47,orb+learned,40,0.980595,False,inliers 18 < 40,32,18,0.5625,0.952653,6,1.59667,2.98077,nan,nan,0.221145,3.46278,3.26731,0.734137,0.0476375
+20,48,orb+learned,51,0.983521,False,inliers 16 < 40,36,16,0.444444,1.11231,5,1.61218,16.2965,nan,nan,0.0977547,1.07997,3.28438,2.02929,0.134109
+21,48,orb+learned,64,0.984934,False,inliers 31 < 40,55,31,0.563636,1.14971,6,1.55894,2.89642,nan,nan,0.0548518,0.855346,3.17128,0.924117,0.0600513
+22,48,orb+learned,54,0.980443,False,inliers 21 < 40,45,21,0.466667,1.01693,6,1.58643,14.9133,nan,nan,0.114936,1.08038,3.11701,0.736048,0.0480721
+20,49,orb+learned,67,0.977966,False,inliers 23 < 40,53,23,0.433962,1.06573,8,1.54396,5.61926,nan,nan,0.0520029,1.77965,3.14328,1.57986,0.102994
+21,49,orb+learned,63,0.980514,False,inliers 29 < 40,57,29,0.508772,1.01377,7,1.51365,12.6267,nan,nan,0.0494248,1.71614,3.02078,1.15606,0.0740116
+22,49,orb+learned,64,0.97179,False,inliers 24 < 40,51,24,0.470588,1.12942,8,1.53748,26.3702,nan,nan,0.146014,4.30498,2.94756,1.3377,0.0849793
+19,50,orb+learned,52,0.98178,False,inliers 14 < 40,40,14,0.35,0.95039,6,1.68355,6.4416,nan,nan,0.103939,1.15201,3.43626,1.39157,0.0934014
+20,50,orb+learned,66,0.980574,False,inliers 17 < 40,55,17,0.309091,0.932704,9,1.64455,15.0114,nan,nan,0.113373,2.90818,3.24078,1.22856,0.0794571
+21,50,orb+learned,70,0.979113,False,inliers 19 < 40,54,19,0.351852,1.26292,9,1.56486,27.4394,nan,nan,0.121033,3.51174,3.00995,1.57359,0.100426
+15,51,orb,25,0.960219,False,too few descriptor matches,17,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+18,51,learned,21,0.972197,False,too few descriptor matches,17,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+19,51,learned,21,0.973264,False,too few descriptor matches,20,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+20,51,orb+learned,30,0.967835,False,too few descriptor matches,21,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+18,52,learned,23,0.953742,False,too few descriptor matches,18,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+19,52,learned,20,0.955772,False,too few descriptor matches,16,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+20,52,orb+learned,35,0.951937,False,too few descriptor matches,29,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+22,52,orb,25,0.94389,False,too few descriptor matches,23,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+18,53,learned,14,0.942582,False,too few descriptor matches,12,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+19,53,learned,13,0.945526,False,too few descriptor matches,10,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+20,53,learned,15,0.945296,False,too few descriptor matches,13,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+18,54,orb+learned,29,0.960239,False,too few descriptor matches,25,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+19,54,learned,25,0.961792,False,too few descriptor matches,22,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+20,54,orb+learned,35,0.962883,False,too few descriptor matches,21,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+21,54,orb,30,0.958167,False,too few descriptor matches,25,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+15,55,learned,18,0.967981,False,too few descriptor matches,15,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+17,55,learned,23,0.968516,False,too few descriptor matches,20,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+18,55,learned,19,0.969035,False,too few descriptor matches,18,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+20,55,orb,38,0.966441,False,inliers 7 < 40,33,7,0.212121,0.610927,2,4.86478,96.8228,nan,nan,4.30082,149.156,4.45385,0.81727,0.0422625
+21,55,orb,28,0.962296,False,too few descriptor matches,22,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+16,56,learned,12,0.967855,False,too few descriptor matches,11,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+17,56,learned,16,0.967562,False,too few descriptor matches,11,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+18,56,learned,20,0.967483,False,too few descriptor matches,16,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+15,57,learned,16,0.961645,False,too few descriptor matches,11,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+16,57,learned,19,0.962041,False,too few descriptor matches,16,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+17,57,learned,20,0.961996,False,too few descriptor matches,16,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+19,57,orb,26,0.959171,False,too few descriptor matches,18,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+15,58,learned,16,0.958204,False,too few descriptor matches,12,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+16,58,learned,23,0.957677,False,too few descriptor matches,17,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+19,58,orb+learned,34,0.956915,False,too few descriptor matches,23,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+20,58,orb,27,0.956203,False,too few descriptor matches,22,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+21,58,orb,27,0.953651,False,too few descriptor matches,23,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+15,59,learned,13,0.962847,False,too few descriptor matches,9,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+16,59,learned,23,0.962649,False,too few descriptor matches,16,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+35,59,learned,6,0.962903,False,too few descriptor matches,5,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+15,60,learned,13,0.976651,False,too few descriptor matches,10,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+16,60,learned,18,0.976256,False,too few descriptor matches,15,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+17,60,learned,19,0.974658,False,too few descriptor matches,17,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+15,61,learned,18,0.978061,False,too few descriptor matches,15,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+16,61,learned,23,0.978811,False,too few descriptor matches,18,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+17,61,orb+learned,27,0.977221,False,too few descriptor matches,21,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+15,62,learned,20,0.984342,False,too few descriptor matches,18,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+16,62,orb+learned,26,0.984966,False,too few descriptor matches,19,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+17,62,orb+learned,26,0.983054,False,too few descriptor matches,21,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+16,63,orb+learned,49,0.983511,False,inliers 14 < 40,38,14,0.368421,1.01643,4,1.48674,9.58538,nan,nan,0.476508,7.75776,3.11518,3.65248,0.279067
+17,63,orb+learned,58,0.985341,False,inliers 18 < 40,44,18,0.409091,1.21778,6,1.1442,1.86919,nan,nan,0.25438,3.444,2.47201,0.911182,0.0650431
+18,63,orb+learned,50,0.986482,False,inliers 18 < 40,37,18,0.486486,1.1763,11,1.01585,14.242,nan,nan,0.137849,1.38706,2.10213,0.37606,0.0246046
+17,64,learned,62,0.98742,False,inliers 26 < 40,53,26,0.490566,1.1638,10,1.08802,15.6756,nan,nan,0.160254,1.83696,2.31829,0.602285,0.0424685
+18,64,orb+learned,95,0.99193,True,accepted,77,47,0.61039,1.10915,16,0.913976,5.6025,0.0252828,0.371643,0.110733,0.843605,1.92974,0.280464,0.02
+19,64,orb+learned,71,0.98661,True,accepted,60,40,0.666667,1.18012,14,0.747296,14.4781,0.0267602,0.440818,0.117482,0.880461,1.57027,0.300332,0.02
+20,64,orb,76,0.977029,False,inliers 35 < 40,64,35,0.546875,1.04858,9,0.669385,29.3646,nan,nan,0.097579,0.887894,1.36078,0.43378,0.0262814
+18,65,orb+learned,92,0.98263,False,two-way PnP inconsistent / failed,75,43,0.573333,1.17116,10,1.02233,10.4259,0.21609,3.14119,0.226956,2.48599,2.13638,0.705998,0.0487735
+19,65,orb+learned,128,0.986655,True,accepted,110,81,0.736364,1.06159,12,0.809404,4.64538,0.0189442,0.352164,0.131281,1.01772,1.73268,0.544465,0.0362641
+20,65,orb+learned,112,0.974492,False,two-way PnP inconsistent / failed,95,68,0.715789,1.08563,12,0.64146,19.5179,0.230859,3.64475,0.138735,1.13381,1.37991,0.560167,0.0359781
+16,66,learned,44,0.968569,False,inliers 19 < 40,41,19,0.463415,1.13249,6,1.74523,38.5804,nan,nan,0.167803,1.28983,3.48582,0.968644,0.0712495
+18,66,orb+learned,83,0.975545,False,two-way PnP inconsistent / failed,74,45,0.608108,1.11726,9,1.26684,11.8844,0.0862526,1.27341,0.162169,1.37015,2.65763,0.657731,0.0443038
+19,66,orb+learned,96,0.976834,False,two-way PnP inconsistent / failed,92,67,0.728261,1.19303,11,1.08235,6.18483,0.125857,1.83877,0.20575,1.91169,2.28419,0.728347,0.0480934
+20,66,orb,91,0.967259,False,two-way PnP inconsistent / failed,81,48,0.592593,1.05548,8,0.9049,19.5152,0.076807,1.23641,0.211322,2.11395,1.91987,0.947628,0.0602972
+18,67,orb+learned,82,0.97787,False,two-way PnP inconsistent / failed,66,45,0.681818,1.13435,8,1.62184,17.1712,0.0581425,0.831006,0.114352,0.455553,3.30604,0.545565,0.0357403
+19,67,orb+learned,108,0.981764,False,two-way PnP inconsistent / failed,95,66,0.694737,1.14082,9,1.35837,0.725806,0.0551122,0.748957,0.205925,1.90847,2.88823,0.60537,0.0397296
+20,67,orb+learned,92,0.974679,True,accepted,80,54,0.675,1.07009,7,1.27155,13.5624,0.0224089,0.430232,0.145069,0.709491,2.6229,0.701498,0.0442273
+16,68,learned,36,0.970542,False,inliers 10 < 40,30,10,0.333333,1.05969,4,1.90124,34.9134,nan,nan,0.955258,15.9003,4.20552,5.41195,0.423514
+18,68,learned,61,0.974432,False,PnP-RANSAC failed,49,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+19,68,orb+learned,86,0.97558,False,two-way PnP inconsistent / failed,76,55,0.723684,1.17471,10,1.64963,6.48694,1.50045,23.0286,0.213685,1.58634,3.41448,0.722483,0.0466656
+20,68,orb,73,0.970155,False,inliers 36 < 40,60,36,0.6,1.16359,8,1.5321,10.4817,nan,nan,0.225177,1.96946,3.14438,0.950605,0.0589483
+21,68,orb,62,0.960484,False,PnP-RANSAC failed,54,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+16,69,learned,30,0.96656,False,too few descriptor matches,26,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+18,69,orb+learned,59,0.968335,False,inliers 27 < 40,53,27,0.509434,1.13657,8,2.07115,22.5745,nan,nan,0.344804,3.82801,4.18604,1.16678,0.0773241
+19,69,orb+learned,83,0.968814,False,two-way PnP inconsistent / failed,74,47,0.635135,1.08827,9,1.91213,8.71143,0.053683,0.805387,0.252228,2.31944,3.96585,0.641907,0.0404892
+20,69,orb,77,0.965335,False,RMSE 1.23 px > 1.2,72,41,0.569444,1.22735,8,1.79653,7.6491,nan,nan,0.209614,1.61649,3.72059,0.899657,0.0543404
+15,70,learned,42,0.961997,False,inliers 16 < 40,39,16,0.410256,1.01817,3,1.07185,10.3904,nan,nan,2.46819,38.4912,4.27932,5.23104,0.418875
+16,70,learned,27,0.961869,False,too few descriptor matches,25,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+17,70,learned,36,0.961037,False,too few descriptor matches,29,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+18,70,orb,65,0.960369,False,inliers 27 < 40,51,27,0.529412,0.969453,6,2.3642,23.9491,nan,nan,0.226164,1.85016,4.78466,0.999688,0.0620086
+19,70,orb,64,0.958519,False,inliers 32 < 40,56,32,0.571429,1.08718,5,2.25459,10.7411,nan,nan,0.237639,1.94823,4.61391,0.928916,0.0550812
+20,70,orb,67,0.956892,False,inliers 27 < 40,58,27,0.465517,1.17244,6,2.03051,7.8139,nan,nan,0.295884,3.06882,4.26661,1.08635,0.0634535
+15,71,orb+learned,43,0.966288,False,inliers 15 < 40,40,15,0.375,0.855616,4,3.46414,52.7477,nan,nan,0.457321,6.3172,6.31613,1.55456,0.104315
+16,71,learned,21,0.966103,False,too few descriptor matches,14,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+17,71,learned,41,0.964286,False,PnP-RANSAC failed,32,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+19,71,orb,62,0.962386,False,inliers 27 < 40,50,27,0.54,0.987565,7,2.49018,16.7973,nan,nan,0.296635,2.78051,5.10201,0.762128,0.0457393
+20,71,orb,60,0.962861,False,inliers 25 < 40,51,25,0.490196,1.2724,7,2.45801,3.13187,nan,nan,0.163111,0.968381,4.98858,0.952809,0.054488
+15,72,learned,23,0.965414,False,too few descriptor matches,20,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+16,72,learned,18,0.964465,False,too few descriptor matches,12,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+17,72,learned,13,0.964286,False,too few descriptor matches,10,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+18,72,orb,40,0.962953,False,inliers 16 < 40,30,16,0.533333,1.00501,4,3.06997,34.3491,nan,nan,0.296435,3.48113,5.92214,1.16013,0.0697557
+19,72,orb,32,0.961991,False,too few descriptor matches,22,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+20,72,orb,39,0.963267,False,inliers 12 < 40,31,12,0.387097,1.00928,4,2.76471,5.73267,nan,nan,0.269982,3.28487,5.58143,1.11583,0.0650266
+12,73,learned,15,0.967608,False,too few descriptor matches,12,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+15,73,learned,24,0.968385,False,too few descriptor matches,21,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+19,73,orb,31,0.965575,False,too few descriptor matches,26,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+20,73,learned,21,0.968765,False,too few descriptor matches,13,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+15,74,learned,26,0.971345,False,too few descriptor matches,25,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+16,74,learned,20,0.970834,False,too few descriptor matches,17,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+17,74,orb,32,0.969929,False,too few descriptor matches,24,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+18,74,orb,37,0.968422,False,inliers 10 < 40,32,10,0.3125,1.05266,2,3.58857,45.9724,nan,nan,0.472703,8.73648,6.61035,2.60165,0.146783
+19,74,orb,33,0.968128,False,too few descriptor matches,27,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+20,74,learned,28,0.973031,False,too few descriptor matches,24,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+17,75,orb,29,0.969824,False,too few descriptor matches,20,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+18,75,orb,39,0.968253,False,inliers 12 < 40,35,12,0.342857,0.877159,5,3.8199,54.9464,nan,nan,0.374066,6.80849,6.84321,1.23803,0.074871
+19,75,orb,29,0.969715,False,too few descriptor matches,26,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+20,75,learned,25,0.973794,False,too few descriptor matches,18,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+21,75,learned,18,0.974863,False,too few descriptor matches,13,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+55,75,learned,13,0.975454,False,too few descriptor matches,13,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+15,76,orb,29,0.958463,False,too few descriptor matches,22,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+18,76,orb,36,0.956725,False,too few descriptor matches,26,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+20,76,orb,30,0.963346,False,too few descriptor matches,23,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+47,76,learned,12,0.972333,False,too few descriptor matches,8,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+54,76,learned,19,0.971683,False,too few descriptor matches,18,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+55,76,learned,20,0.972022,False,too few descriptor matches,17,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+18,77,orb,29,0.961979,False,too few descriptor matches,19,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+20,77,orb,31,0.969144,False,too few descriptor matches,18,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+21,77,learned,21,0.972757,False,too few descriptor matches,13,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+47,77,learned,17,0.974832,False,too few descriptor matches,11,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+55,77,learned,13,0.973763,False,too few descriptor matches,10,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+18,78,orb,32,0.964445,False,too few descriptor matches,29,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+20,78,orb+learned,28,0.973426,False,too few descriptor matches,17,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+21,78,learned,17,0.974006,False,too few descriptor matches,14,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+48,78,learned,17,0.973457,False,too few descriptor matches,9,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+20,79,orb,28,0.970138,False,too few descriptor matches,18,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+21,79,learned,13,0.971067,False,too few descriptor matches,8,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+47,79,orb,34,0.969829,False,too few descriptor matches,18,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+48,79,learned,20,0.972957,False,too few descriptor matches,15,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+54,79,learned,16,0.970267,False,too few descriptor matches,13,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+15,80,orb,26,0.963351,False,too few descriptor matches,20,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+18,80,orb,26,0.963453,False,too few descriptor matches,22,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+20,80,learned,17,0.975742,False,too few descriptor matches,15,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+21,80,learned,15,0.976404,False,too few descriptor matches,13,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+22,80,learned,20,0.976187,False,too few descriptor matches,19,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+21,81,learned,6,0.974517,False,too few descriptor matches,6,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+47,81,learned,20,0.975309,False,too few descriptor matches,16,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+48,81,learned,12,0.976777,False,too few descriptor matches,10,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+20,82,orb,31,0.972674,False,too few descriptor matches,19,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+22,82,learned,14,0.975861,False,too few descriptor matches,11,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+47,82,orb+learned,30,0.978576,False,too few descriptor matches,18,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+48,82,learned,17,0.977685,False,too few descriptor matches,11,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+18,83,orb,29,0.966844,False,too few descriptor matches,20,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+20,83,orb,33,0.981488,False,too few descriptor matches,26,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+21,83,orb,35,0.981937,False,too few descriptor matches,26,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+22,83,learned,16,0.982684,False,too few descriptor matches,13,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+46,83,learned,28,0.98227,False,too few descriptor matches,18,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+47,83,learned,28,0.982387,False,too few descriptor matches,19,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+20,84,orb,43,0.980237,False,inliers 10 < 40,32,10,0.3125,1.064,2,1.80348,34.4496,nan,nan,0.994067,27.9585,4.34508,6.39279,0.3979
+42,84,orb,44,0.97305,False,too few descriptor matches,28,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+44,84,learned,27,0.986548,False,too few descriptor matches,14,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+45,84,learned,25,0.988261,False,too few descriptor matches,17,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+46,84,learned,38,0.987053,False,too few descriptor matches,24,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+50,84,orb,40,0.95693,False,inliers 13 < 40,30,13,0.433333,1.0864,3,1.59421,74.2439,nan,nan,0.0652999,0.629233,2.63806,1.82006,0.0496569
+44,85,learned,21,0.989148,False,too few descriptor matches,12,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+45,85,learned,41,0.991313,False,inliers 18 < 40,30,18,0.6,1.09216,6,0.982795,4.15431,nan,nan,0.21009,2.92044,2.01857,1.28078,0.0562807
+46,85,orb+learned,53,0.990062,False,inliers 25 < 40,38,25,0.657895,1.05667,8,0.988169,15.6078,nan,nan,0.0544257,0.594757,1.93197,0.652258,0.0287941
+47,85,orb,53,0.987327,False,inliers 27 < 40,37,27,0.72973,1.00113,9,1.16486,30.116,nan,nan,0.0610597,0.419845,2.19959,0.483574,0.02
+48,85,orb,52,0.980748,False,inliers 17 < 40,39,17,0.435897,0.731387,7,1.31211,45.473,nan,nan,0.0858592,0.449788,2.38349,0.430442,0.02
+22,86,learned,43,0.990017,False,inliers 9 < 40,35,9,0.257143,0.795395,2,1.11089,9.4793,nan,nan,1.10135,23.6833,2.77651,4.74807,0.307513
+45,86,learned,36,0.988347,False,too few descriptor matches,28,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+46,86,orb+learned,89,0.989036,True,accepted,71,51,0.71831,1.00296,10,0.935056,16.1889,0.0243316,0.585881,0.0806025,0.558031,1.79901,0.397526,0.02
+47,86,orb,96,0.987574,False,inliers 38 < 40,74,38,0.513514,0.98165,9,1.04758,30.6377,nan,nan,0.0664017,0.470824,1.95547,0.438003,0.02
+48,86,orb,59,0.981045,False,inliers 28 < 40,46,28,0.608696,1.002,8,1.2123,46.9137,nan,nan,0.119567,1.5635,2.14334,0.573656,0.023372
+21,87,learned,29,0.987671,False,too few descriptor matches,19,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+22,87,learned,33,0.992091,False,inliers 12 < 40,31,12,0.387097,0.894452,7,1.2641,29.231,nan,nan,0.22139,2.33399,2.64708,0.5982,0.0336935
+23,87,learned,41,0.992064,False,inliers 16 < 40,36,16,0.444444,0.932161,7,1.33242,15.0516,nan,nan,0.188402,1.38097,2.7532,1.21604,0.0777167
+46,87,orb,87,0.984457,False,two-way PnP inconsistent / failed,65,48,0.738462,1.04456,8,0.924846,15.5037,0.0453822,1.06149,0.0763598,0.336356,1.79255,0.495047,0.021992
+47,87,orb,77,0.984235,False,inliers 38 < 40,58,38,0.655172,1.11509,6,1.01832,30.019,nan,nan,0.0818863,0.519321,1.8712,0.587657,0.0265621
+48,87,orb,59,0.978481,False,inliers 33 < 40,40,33,0.825,1.05634,6,1.09813,45.3038,nan,nan,0.0733115,0.621738,1.93322,0.596397,0.0244165
+21,88,learned,30,0.985439,False,too few descriptor matches,22,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+22,88,learned,43,0.990656,False,inliers 15 < 40,35,15,0.428571,1.08241,6,1.23569,31.2739,nan,nan,0.147117,2.61546,2.30174,1.31737,0.0889911
+23,88,learned,49,0.993195,False,inliers 18 < 40,37,18,0.486486,1.07362,7,1.00643,12.4557,nan,nan,0.209788,1.66967,2.13674,0.701651,0.0421305
+46,88,orb,62,0.981909,False,inliers 35 < 40,45,35,0.777778,1.02244,8,1.02049,13.0815,nan,nan,0.0686948,0.802455,1.97919,0.772355,0.0353097
+47,88,orb,64,0.982557,True,accepted,52,42,0.807692,0.858682,8,1.03042,27.5718,0.0270975,0.595649,0.0650447,0.378955,1.9199,0.551448,0.0247403
+48,88,orb,51,0.976336,False,inliers 33 < 40,36,33,0.916667,0.957083,7,1.08363,42.5752,nan,nan,0.096634,0.272093,1.90705,0.540561,0.0248197
+20,89,orb,38,0.968777,False,inliers 12 < 40,32,12,0.375,0.995873,6,0.891781,64.0857,nan,nan,0.201063,1.6373,1.6567,0.761909,0.047322
+22,89,learned,21,0.983647,False,too few descriptor matches,19,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+23,89,orb+learned,39,0.990948,False,inliers 21 < 40,33,21,0.636364,0.994671,9,0.734151,17.3918,nan,nan,0.160074,1.25867,1.57113,0.472677,0.0272038
+41,89,learned,19,0.983155,False,too few descriptor matches,15,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+46,89,orb,37,0.966739,False,too few descriptor matches,28,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+23,90,orb+learned,38,0.980527,False,too few descriptor matches,29,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+24,90,orb,45,0.970164,False,inliers 17 < 40,37,17,0.459459,1.09091,6,0.765651,11.4624,nan,nan,0.284171,2.9007,1.34606,0.987372,0.0577774
+30,90,orb,38,0.968128,False,inliers 21 < 40,32,21,0.65625,0.989576,4,0.580629,54.4872,nan,nan,0.190697,0.907367,1.13115,1.13997,0.0538689
+40,90,learned,12,0.978722,False,too few descriptor matches,11,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+41,90,learned,15,0.976752,False,too few descriptor matches,13,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+7,91,learned,7,0.986735,False,too few descriptor matches,5,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+23,91,orb,33,0.977489,False,too few descriptor matches,28,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+26,91,learned,28,0.991458,False,too few descriptor matches,26,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+29,91,orb,50,0.980648,False,inliers 25 < 40,39,25,0.641026,0.87333,5,0.516073,43.6943,nan,nan,0.180243,1.11166,1.02736,0.499751,0.0238002
+36,91,orb,41,0.976021,False,inliers 21 < 40,31,21,0.677419,1.01831,5,0.792353,43.7842,nan,nan,0.16727,0.677509,1.25899,1.36626,0.0881767
+39,91,learned,19,0.989609,False,too few descriptor matches,18,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+6,92,learned,13,0.989817,False,too few descriptor matches,10,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+23,92,orb,41,0.975577,False,inliers 13 < 40,31,13,0.419355,1.1249,3,0.35569,49.4362,nan,nan,0.162868,1.9803,0.784626,1.30553,0.0606087
+26,92,learned,19,0.991559,False,too few descriptor matches,15,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+28,92,orb,41,0.982319,False,inliers 17 < 40,37,17,0.459459,1.03956,6,0.474499,25.9877,nan,nan,0.201844,2.74537,0.697223,0.826478,0.047792
+29,92,orb,53,0.983393,False,inliers 28 < 40,46,28,0.608696,1.06933,6,0.256963,36.907,nan,nan,0.168901,1.88906,0.440864,0.52402,0.0254891
+39,92,learned,25,0.989647,False,too few descriptor matches,18,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+26,93,learned,33,0.994037,False,inliers 15 < 40,30,15,0.5,0.887276,7,0.429888,17.04,nan,nan,0.153652,1.77778,0.759597,0.529371,0.024958
+27,93,learned,51,0.992798,False,inliers 32 < 40,40,32,0.8,1.19269,10,0.430494,3.7235,nan,nan,0.153799,1.17227,0.720774,0.397727,0.02
+28,93,orb,81,0.984018,True,accepted,66,52,0.787879,1.07299,11,0.294635,13.2764,0.0170759,0.303015,0.148527,1.52636,0.45203,0.248641,0.02
+30,93,orb,67,0.98579,True,accepted,59,47,0.79661,1.03424,11,0.232725,21.2505,0.00318545,0.107474,0.151978,1.47112,0.273256,0.245508,0.02
+31,93,orb,58,0.983084,False,inliers 30 < 40,49,30,0.612245,1.2374,9,0.517758,18.8211,nan,nan,0.16097,1.86545,0.837124,0.47723,0.0250117
+39,93,learned,36,0.993566,False,inliers 18 < 40,30,18,0.6,1.17266,7,0.846011,4.92936,nan,nan,0.190028,2.44623,1.53366,1.33592,0.0888757
+23,94,orb,39,0.973632,False,inliers 14 < 40,33,14,0.424242,1.07318,1,0.767035,56.109,nan,nan,0.542567,15.2096,1.57776,4.764,0.167692
+26,94,learned,26,0.992285,False,too few descriptor matches,25,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+27,94,learned,30,0.991642,False,too few descriptor matches,27,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+28,94,orb,54,0.983432,False,inliers 22 < 40,46,22,0.478261,1.02553,8,0.545859,13.7539,nan,nan,0.183287,2.49043,0.955348,0.642399,0.0379926
+30,94,orb,49,0.985694,False,inliers 30 < 40,42,30,0.714286,1.16829,10,0.475675,20.6467,nan,nan,0.144929,1.43501,0.764469,0.404341,0.02
+39,94,learned,31,0.992056,False,too few descriptor matches,24,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+26,95,learned,23,0.989404,False,too few descriptor matches,21,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+27,95,learned,26,0.989525,False,too few descriptor matches,20,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+28,95,orb,43,0.98499,False,inliers 19 < 40,36,19,0.527778,1.08045,3,0.727827,5.13384,nan,nan,0.175465,1.07894,1.30524,4.19302,0.241899
+29,95,orb,51,0.989208,False,inliers 26 < 40,43,26,0.604651,0.990858,7,0.431518,17.8897,nan,nan,0.141772,1.32352,0.700189,0.380299,0.02
+30,95,orb,38,0.986008,False,inliers 15 < 40,32,15,0.46875,0.955752,4,0.724772,14.7314,nan,nan,0.203346,2.73894,1.24009,1.38399,0.0784124
+38,95,learned,12,0.989395,False,too few descriptor matches,11,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+0,96,learned,10,0.99011,False,too few descriptor matches,9,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+1,96,learned,7,0.990065,False,too few descriptor matches,6,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+2,96,learned,7,0.99041,False,too few descriptor matches,7,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+28,96,orb,41,0.982558,False,inliers 22 < 40,35,22,0.628571,1.08654,5,0.959377,1.93099,nan,nan,0.192472,1.57366,1.7642,0.606824,0.0352217
+29,96,orb,61,0.989327,False,inliers 29 < 40,47,29,0.617021,1.18884,7,0.671034,13.533,nan,nan,0.171429,0.945208,1.18034,0.5326,0.0299836
+36,96,orb,41,0.981926,False,inliers 15 < 40,32,15,0.46875,0.9574,3,1.48905,16.4686,nan,nan,0.170859,2.43774,2.80063,0.963828,0.0643614
+5,97,learned,8,0.989725,False,too few descriptor matches,6,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+6,97,learned,6,0.989363,False,too few descriptor matches,6,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+18,97,orb,31,0.979134,False,too few descriptor matches,17,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+29,97,orb+learned,44,0.98951,False,inliers 11 < 40,37,11,0.297297,1.20387,7,0.937828,11.9204,nan,nan,0.146389,1.74619,1.73212,0.552174,0.0351236
+36,97,orb,27,0.982201,False,too few descriptor matches,22,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+3,98,learned,18,0.985175,False,too few descriptor matches,15,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+5,98,learned,4,0.985976,False,too few descriptor matches,4,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+29,98,orb+learned,40,0.987143,False,inliers 13 < 40,32,13,0.40625,1.15881,3,1.13809,4.36792,nan,nan,0.273319,6.61841,2.21902,3.20955,0.274555
+30,98,orb,27,0.978201,False,too few descriptor matches,21,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+35,98,orb,36,0.976327,False,too few descriptor matches,27,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+3,99,learned,16,0.981922,False,too few descriptor matches,12,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+5,99,learned,11,0.983468,False,too few descriptor matches,8,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+17,99,orb,28,0.976815,False,too few descriptor matches,21,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+18,99,orb,25,0.97908,False,too few descriptor matches,14,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+29,99,orb+learned,26,0.983919,False,too few descriptor matches,24,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+3,100,learned,8,0.980256,False,too few descriptor matches,7,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+5,100,learned,4,0.981614,False,too few descriptor matches,4,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+29,100,learned,24,0.983362,False,too few descriptor matches,20,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+3,101,learned,16,0.981658,False,too few descriptor matches,13,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+5,101,learned,1,0.982913,False,too few descriptor matches,1,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+29,101,learned,20,0.981719,False,too few descriptor matches,18,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+3,102,learned,14,0.980091,False,too few descriptor matches,11,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+5,102,learned,2,0.980836,False,too few descriptor matches,1,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+29,102,learned,19,0.979496,False,too few descriptor matches,17,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+3,103,learned,11,0.971784,False,too few descriptor matches,9,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+4,103,learned,6,0.973401,False,too few descriptor matches,5,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+5,103,learned,2,0.969788,False,too few descriptor matches,2,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+35,103,orb,29,0.966417,False,too few descriptor matches,20,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+3,104,learned,4,0.971093,False,too few descriptor matches,3,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+4,104,learned,11,0.974734,False,too few descriptor matches,6,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+5,104,learned,9,0.969255,False,too few descriptor matches,7,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+5,105,learned,8,0.963515,False,too few descriptor matches,6,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+35,105,learned,24,0.967447,False,too few descriptor matches,16,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+72,105,learned,3,0.963884,False,too few descriptor matches,2,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+3,106,learned,11,0.969272,False,too few descriptor matches,11,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+5,106,learned,9,0.976141,False,too few descriptor matches,4,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+6,106,learned,6,0.97092,False,too few descriptor matches,5,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+3,107,learned,17,0.97004,False,too few descriptor matches,14,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+5,107,learned,2,0.970038,False,too few descriptor matches,2,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+35,107,orb,29,0.963817,False,too few descriptor matches,17,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+56,107,learned,9,0.966669,False,too few descriptor matches,7,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+3,108,learned,14,0.978533,False,too few descriptor matches,13,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+5,108,learned,10,0.976044,False,too few descriptor matches,8,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+6,108,learned,9,0.973426,False,too few descriptor matches,6,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+0,109,learned,17,0.976359,False,too few descriptor matches,13,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+3,109,learned,16,0.98431,False,too few descriptor matches,13,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+5,109,learned,8,0.978071,False,too few descriptor matches,6,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+17,109,orb,25,0.956089,False,too few descriptor matches,14,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+0,110,learned,7,0.97664,False,too few descriptor matches,5,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+3,110,learned,22,0.986077,False,too few descriptor matches,18,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+4,110,orb+learned,30,0.978891,False,too few descriptor matches,24,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+3,111,learned,19,0.98418,False,too few descriptor matches,16,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+4,111,orb+learned,51,0.985061,False,inliers 17 < 40,39,17,0.435897,1.13458,5,1.18308,10.6205,nan,nan,0.408147,5.90294,2.19641,1.04434,0.0466415
+5,111,orb+learned,26,0.988772,False,too few descriptor matches,19,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+81,111,orb,26,0.934077,False,too few descriptor matches,14,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+4,112,orb,42,0.980573,False,inliers 14 < 40,35,14,0.4,1.02622,4,0.876083,22.3421,nan,nan,0.164192,3.29694,1.80373,1.15336,0.0480909
+5,112,orb+learned,29,0.993451,False,too few descriptor matches,20,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+6,112,orb+learned,29,0.99199,False,too few descriptor matches,26,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+7,112,learned,20,0.988711,False,too few descriptor matches,13,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+4,113,orb,49,0.970711,False,inliers 27 < 40,40,27,0.675,1.05647,6,0.825117,31.9655,nan,nan,0.277836,1.92276,1.6779,1.21104,0.0470664
+6,113,orb+learned,32,0.990181,False,too few descriptor matches,29,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+7,113,learned,23,0.991554,False,too few descriptor matches,18,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+39,113,learned,12,0.988646,False,too few descriptor matches,11,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+83,113,orb,28,0.965964,False,too few descriptor matches,16,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+4,114,orb,26,0.961934,False,too few descriptor matches,20,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+7,114,orb,27,0.986577,False,too few descriptor matches,24,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+12,114,learned,18,0.987511,False,too few descriptor matches,18,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+18,114,orb,28,0.979949,False,too few descriptor matches,21,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+29,114,learned,16,0.987511,False,too few descriptor matches,12,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+39,114,learned,11,0.988214,False,too few descriptor matches,10,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+12,115,orb+learned,52,0.990133,False,inliers 24 < 40,45,24,0.533333,0.929562,3,0.681322,28.9122,nan,nan,1.91232,18.2484,1.9251,2.41942,0.224227
+13,115,learned,41,0.986843,False,inliers 16 < 40,33,16,0.484848,0.860923,4,1.9724,63.1186,nan,nan,0.263247,1.0175,3.2342,3.65666,0.311594
+19,115,orb,53,0.981412,False,inliers 27 < 40,41,27,0.658537,0.929039,4,2.4016,33.3432,nan,nan,0.379476,2.14453,4.42498,2.17651,0.146487
+20,115,orb,53,0.986565,False,inliers 24 < 40,35,24,0.685714,0.994244,4,2.47544,19.352,nan,nan,0.165584,0.346759,4.79653,3.79215,0.242769
+39,115,learned,7,0.987914,False,too few descriptor matches,6,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+11,116,learned,20,0.986755,False,too few descriptor matches,15,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+12,116,orb+learned,39,0.990096,False,inliers 21 < 40,35,21,0.6,1.08683,4,0.959418,33.1429,nan,nan,1.80103,18.0344,2.46627,8.3108,0.759355
+20,116,orb,46,0.986298,False,inliers 23 < 40,34,23,0.676471,0.785459,4,2.49056,21.6042,nan,nan,0.130407,2.42283,4.75545,3.19491,0.204408
+21,116,orb,48,0.983637,False,inliers 23 < 40,40,23,0.575,0.839503,4,2.4855,4.73666,nan,nan,0.47448,3.46475,4.87081,2.63265,0.1686
+39,116,learned,7,0.988031,False,too few descriptor matches,4,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+12,117,learned,46,0.989709,False,inliers 18 < 40,39,18,0.461538,0.981131,3,1.56259,42.8541,nan,nan,0.831122,8.4806,3.45927,7.71035,0.686732
+13,117,learned,33,0.987295,False,too few descriptor matches,29,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+19,117,orb,69,0.981443,False,inliers 26 < 40,48,26,0.541667,0.842985,5,2.24872,37.4823,nan,nan,0.449129,2.67152,4.09104,1.75726,0.117653
+20,117,orb+learned,71,0.987952,False,inliers 33 < 40,51,33,0.647059,0.90671,5,2.28197,22.4269,nan,nan,0.326824,1.62797,4.37332,1.48119,0.0987406
+21,117,orb,64,0.984887,False,inliers 32 < 40,49,32,0.653061,0.862932,6,2.29813,6.87898,nan,nan,0.300854,2.22186,4.5168,0.601699,0.0397105
+12,118,learned,48,0.989478,False,inliers 18 < 40,42,18,0.428571,0.934572,4,0.551105,24.0753,nan,nan,2.69506,28.1425,2.00801,3.16633,0.283784
+13,118,learned,43,0.987412,False,inliers 12 < 40,33,12,0.363636,0.821271,3,2.8216,72.6328,nan,nan,0.80626,7.52686,4.23315,3.69771,0.292031
+19,118,orb,70,0.982739,False,two-way PnP inconsistent / failed,55,42,0.763636,0.836975,8,2.0811,37.0967,0.0553933,0.882513,0.279614,1.56161,3.79905,0.360681,0.0228963
+20,118,orb+learned,59,0.990143,False,inliers 30 < 40,43,30,0.697674,1.01236,6,2.09878,22.0513,nan,nan,0.287688,1.31744,4.02248,0.999658,0.0648794
+21,118,orb,50,0.98717,False,inliers 29 < 40,43,29,0.674419,0.972788,5,2.12265,6.38774,nan,nan,0.340022,2.13335,4.14783,0.643144,0.0412666
+12,119,learned,52,0.989126,False,inliers 19 < 40,46,19,0.413043,0.921431,2,0.305888,24.1936,nan,nan,2.33993,26.664,2.84324,2.39129,0.222467
+18,119,orb,60,0.980724,False,inliers 27 < 40,48,27,0.5625,0.943896,3,1.59825,45.8588,nan,nan,0.704319,8.07325,2.97186,2.72384,0.183393
+19,119,orb,84,0.982875,False,two-way PnP inconsistent / failed,67,52,0.776119,0.912194,7,1.9619,36.4319,0.292089,4.46485,0.25879,1.39638,3.62313,0.941402,0.0595932
+20,119,orb+learned,79,0.990338,False,inliers 39 < 40,57,39,0.684211,0.993007,8,1.92134,19.3824,nan,nan,0.392444,3.1347,3.71724,1.07973,0.0673832
+22,119,learned,39,0.988022,False,too few descriptor matches,29,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+12,120,learned,55,0.989652,False,inliers 18 < 40,51,18,0.352941,0.888339,4,0.293914,24.234,nan,nan,2.47885,28.167,3.04913,2.75375,0.250313
+13,120,learned,27,0.987734,False,too few descriptor matches,25,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+19,120,orb,76,0.982523,False,two-way PnP inconsistent / failed,68,58,0.852941,0.942738,9,1.95236,38.346,nan,nan,0.252553,1.2766,3.60876,0.687978,0.0435331
+20,120,orb+learned,89,0.989926,False,two-way PnP inconsistent / failed,75,55,0.733333,1.00944,9,1.90865,22.9082,0.0918042,1.38106,0.278981,1.37713,3.6992,0.588267,0.0367989
+21,120,orb,69,0.98733,False,inliers 31 < 40,54,31,0.574074,0.932941,6,1.88461,7.71545,nan,nan,0.269444,1.54786,3.73199,0.564713,0.0352283
+12,121,learned,36,0.989998,False,inliers 13 < 40,31,13,0.419355,0.996671,3,0.456288,33.1364,nan,nan,2.65668,31.6637,3.45641,3.1478,0.28757
+15,121,learned,41,0.986751,False,inliers 13 < 40,33,13,0.393939,1.03298,3,1.20109,60.0832,nan,nan,2.87106,35.3779,2.02508,7.82202,0.597966
+21,121,orb,60,0.986046,False,inliers 33 < 40,45,33,0.733333,1.07016,7,1.88909,20.5149,nan,nan,0.271469,1.23517,3.65196,0.535652,0.0315035
+22,121,orb+learned,53,0.988724,False,inliers 25 < 40,41,25,0.609756,1.1253,7,1.81893,5.54933,nan,nan,0.281549,1.4849,3.63078,0.544912,0.0334171
+23,121,orb,54,0.98648,False,inliers 28 < 40,40,28,0.7,1.07427,4,1.76571,11.7711,nan,nan,0.311756,1.63987,3.52048,0.689401,0.0454589
+12,122,learned,14,0.991002,False,too few descriptor matches,10,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+22,122,orb+learned,43,0.988942,False,inliers 19 < 40,35,19,0.542857,0.96128,3,1.73869,14.081,nan,nan,0.307652,2.01117,3.48571,0.737477,0.0454338
+23,122,orb+learned,45,0.989091,False,inliers 21 < 40,31,21,0.677419,0.987881,4,1.69115,6.37206,nan,nan,0.306835,1.59077,3.40763,0.728164,0.0422841
+24,122,orb,54,0.982776,False,inliers 33 < 40,41,33,0.804878,1.02979,6,1.59215,17.6825,nan,nan,0.283926,1.76681,3.19167,0.540925,0.028999
+12,123,learned,24,0.989313,False,too few descriptor matches,20,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+20,123,orb,53,0.985395,False,inliers 19 < 40,38,19,0.5,0.973934,4,1.87064,44.0729,nan,nan,0.257501,0.895512,3.42346,0.843122,0.0493304
+21,123,orb,48,0.987909,False,inliers 12 < 40,33,12,0.363636,1.10204,4,1.79374,29.9465,nan,nan,0.162586,0.790263,3.437,1.3325,0.0836995
+22,123,learned,35,0.990421,False,too few descriptor matches,25,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+23,123,learned,39,0.989166,False,too few descriptor matches,27,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+24,123,orb,56,0.982175,False,inliers 29 < 40,39,29,0.74359,1.08793,9,1.47403,18.2161,nan,nan,0.311668,1.77437,2.95674,0.482379,0.0242944
+12,124,learned,29,0.989391,False,too few descriptor matches,25,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+20,124,orb,61,0.985985,False,inliers 30 < 40,51,30,0.588235,1.12931,6,1.94079,45.1014,nan,nan,0.231807,1.30936,3.51198,0.837208,0.048227
+21,124,orb+learned,64,0.989696,False,inliers 22 < 40,51,22,0.431373,1.05589,7,1.62457,26.0067,nan,nan,0.33951,3.02126,3.22875,1.10464,0.0643674
+22,124,learned,45,0.989605,False,inliers 18 < 40,30,18,0.6,1.12043,8,1.61055,12.8107,nan,nan,0.284296,1.6083,3.25301,0.640067,0.0356575
+23,124,orb,57,0.988396,False,inliers 26 < 40,38,26,0.684211,0.975701,5,1.54777,8.16417,nan,nan,0.311064,1.98106,3.14341,0.566646,0.0314492
+20,125,orb,78,0.984317,False,inliers 26 < 40,62,26,0.419355,1.0824,7,1.57131,40.9014,nan,nan,0.272421,3.74415,3.08382,0.84779,0.0500171
+21,125,orb,60,0.988623,False,inliers 23 < 40,52,23,0.442308,0.964794,5,1.67846,28.7542,nan,nan,0.407375,3.70215,3.17401,1.08539,0.0666273
+22,125,learned,54,0.99188,False,inliers 17 < 40,38,17,0.447368,1.16496,6,1.39577,10.0961,nan,nan,0.324672,3.49856,2.92775,0.991695,0.0595334
+24,125,orb,71,0.979245,True,accepted,56,45,0.803571,0.924166,8,1.23431,19.0419,0.00882921,0.224321,0.251098,1.3188,2.50949,0.329584,0.02
+86,125,learned,53,0.989579,False,inliers 21 < 40,38,21,0.552632,0.971013,5,1.59361,19.3432,nan,nan,0.114496,0.449264,3.20005,0.732196,0.039442
+87,125,learned,56,0.990225,False,inliers 25 < 40,41,25,0.609756,0.979524,6,1.46322,18.5314,nan,nan,0.122014,0.441718,2.91343,0.653909,0.0356288
+20,126,orb,87,0.984436,False,RMSE 1.28 px > 1.2,77,43,0.558442,1.27748,9,1.67853,43.736,nan,nan,0.195865,0.892745,3.16263,0.787947,0.0467228
+21,126,orb,65,0.989614,False,inliers 25 < 40,53,25,0.471698,1.11123,8,1.43795,26.7881,nan,nan,0.28841,2.85645,2.95261,0.925573,0.0563123
+22,126,learned,32,0.992622,False,too few descriptor matches,29,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+66,126,orb,70,0.956352,False,implausible relative motion,59,40,0.677966,1.05813,6,0.737355,61.511,nan,nan,0.107993,0.546672,1.24815,0.588484,0.0320381
+86,126,learned,61,0.991333,False,inliers 23 < 40,42,23,0.547619,1.03196,5,1.28675,18.6185,nan,nan,0.0867084,0.687236,2.60154,0.664001,0.0357632
+87,126,learned,57,0.99163,False,inliers 25 < 40,37,25,0.675676,1.1602,5,1.16345,18.0212,nan,nan,0.0774723,0.751253,2.34304,0.75445,0.0442926
+86,127,orb+learned,93,0.993569,True,accepted,74,56,0.756757,0.97793,8,1.01715,14.1127,0.034778,0.60204,0.087972,0.602569,2.03892,0.338827,0.02
+87,127,orb+learned,97,0.994086,True,accepted,75,55,0.733333,0.95541,10,0.912471,13.6642,0.00604648,0.0972409,0.0859811,0.795353,1.83382,0.331684,0.02
+88,127,orb+learned,95,0.992262,False,redundant (more loops for this keyframe),64,52,0.8125,0.977652,12,0.922095,11.2879,0.00720702,0.108822,0.0836791,0.662163,1.8474,0.329668,0.02
+84,128,orb,91,0.991329,False,redundant (more loops for this keyframe),72,49,0.680556,1.16711,12,1.16603,11.5639,0.0303315,0.965334,0.0995244,1.02171,2.29967,0.519535,0.0238935
+85,128,learned,87,0.993443,False,redundant (more loops for this keyframe),64,52,0.8125,0.990911,11,0.948161,11.0854,0.0104942,0.253967,0.0980485,0.727437,1.87188,0.35696,0.02
+86,128,orb+learned,123,0.993708,True,accepted,102,77,0.754902,1.02652,11,0.758571,11.2806,0.0183705,0.364097,0.0797795,0.719347,1.5187,0.269968,0.02
+87,128,orb+learned,138,0.993029,True,accepted,102,83,0.813725,0.951613,12,0.716351,10.4673,0.00648265,0.121827,0.0745306,0.588342,1.43292,0.251257,0.02
+84,129,orb+learned,127,0.992562,False,redundant (more loops for this keyframe),98,65,0.663265,1.15706,13,0.849707,11.341,0.0130419,0.358237,0.0644519,0.513443,1.66481,0.361863,0.02
+85,129,learned,112,0.993728,False,redundant (more loops for this keyframe),87,68,0.781609,1.0061,13,0.638935,11.2103,0.00545588,0.113896,0.068171,0.551949,1.26043,0.308583,0.02
+86,129,orb+learned,161,0.991937,True,accepted,130,94,0.723077,1.01992,13,0.522695,11.5714,0.0137173,0.256916,0.061842,0.707011,1.04849,0.246241,0.02
+87,129,orb,127,0.989729,True,accepted,98,78,0.795918,0.985247,10,0.590209,10.8097,0.00696852,0.180411,0.0583908,0.703506,1.19391,0.300659,0.02
+84,130,orb+learned,159,0.995094,True,accepted,132,102,0.772727,1.09795,16,0.554393,5.74553,0.00590677,0.165012,0.0567893,0.678082,1.06685,0.235012,0.02
+85,130,orb+learned,176,0.995757,True,accepted,145,120,0.827586,0.909761,17,0.378839,5.82765,0.00277382,0.0676003,0.0545047,0.690004,0.733232,0.2,0.02
+86,130,orb+learned,131,0.991858,False,redundant (more loops for this keyframe),103,83,0.805825,0.945389,11,0.412831,6.57187,0.00949053,0.176365,0.0578876,0.896389,0.831459,0.248926,0.02
+84,131,orb,104,0.990046,False,redundant (more loops for this keyframe),86,53,0.616279,1.07917,12,0.39811,11.0138,0.0106734,0.206843,0.0617232,0.594578,0.739556,0.35136,0.02
+85,131,orb+learned,155,0.992092,True,accepted,127,98,0.771654,0.995367,14,0.280018,10.7673,0.00949088,0.184352,0.0582039,0.671817,0.502989,0.2,0.02
+86,131,orb+learned,131,0.992284,True,accepted,104,70,0.673077,0.939323,10,0.439596,10.5101,0.00807432,0.220267,0.0509789,0.794465,0.867357,0.298943,0.02
+87,131,learned,95,0.991992,False,redundant (more loops for this keyframe),77,64,0.831169,1.01697,12,0.704268,11.1332,0.0163463,0.375241,0.0495276,0.762948,1.40344,0.321365,0.02
+85,132,orb+learned,91,0.989239,True,accepted,74,41,0.554054,1.0223,15,0.338857,15.6608,0.0410175,0.620969,0.0350502,0.68387,0.689522,0.325469,0.02
+86,132,orb+learned,71,0.989722,False,inliers 37 < 40,53,37,0.698113,1.09594,8,0.546971,15.3398,nan,nan,0.0509876,0.803492,1.09366,0.467973,0.0261823
+87,132,orb+learned,59,0.990031,False,inliers 21 < 40,51,21,0.411765,1.11052,10,0.79482,16.1164,nan,nan,0.0439722,0.661029,1.58401,0.570451,0.0302498
+44,133,orb+learned,53,0.990973,False,inliers 26 < 40,38,26,0.684211,0.757133,7,0.685468,1.1852,nan,nan,0.127491,1.9723,1.33274,0.691039,0.0307617
+45,133,learned,47,0.988484,False,inliers 22 < 40,35,22,0.628571,0.805971,8,0.652748,12.5273,nan,nan,0.105392,1.41814,1.27467,0.664461,0.0293495
+84,133,orb,60,0.985545,False,inliers 23 < 40,41,23,0.560976,1.03655,6,0.693915,12.8373,nan,nan,0.0528783,0.743442,1.37477,0.700741,0.0452856
+85,133,orb+learned,85,0.988219,False,inliers 32 < 40,65,32,0.492308,1.0698,8,0.513118,12.8512,nan,nan,0.0502929,1.13884,1.07945,0.923298,0.0558509
+43,134,learned,24,0.982079,False,too few descriptor matches,17,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+44,134,orb+learned,43,0.98876,False,inliers 28 < 40,34,28,0.823529,0.718343,8,0.488025,2.88892,nan,nan,0.112363,1.97722,0.901183,0.381949,0.02
+45,134,orb+learned,50,0.985671,False,inliers 25 < 40,40,25,0.625,0.973093,9,0.399449,12.1949,nan,nan,0.0839232,1.34374,0.748188,0.619033,0.0277181
+85,134,orb,48,0.981034,False,inliers 15 < 40,33,15,0.454545,0.908177,8,0.828654,11.5249,nan,nan,0.0489672,1.15382,1.66787,0.708883,0.0424998
+42,135,learned,15,0.968844,False,too few descriptor matches,11,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+43,135,learned,24,0.978565,False,too few descriptor matches,13,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+44,135,orb+learned,35,0.971573,False,too few descriptor matches,17,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+46,135,orb,36,0.956298,False,too few descriptor matches,17,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+85,135,orb,35,0.961449,False,too few descriptor matches,23,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+46,136,orb,33,0.944509,False,too few descriptor matches,21,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+88,136,orb+learned,40,0.97075,False,too few descriptor matches,25,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+89,136,orb+learned,36,0.978909,False,too few descriptor matches,27,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+90,136,learned,29,0.97689,False,too few descriptor matches,23,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+88,137,orb,41,0.981142,False,too few descriptor matches,26,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+89,137,orb+learned,41,0.988746,False,inliers 13 < 40,31,13,0.419355,1.14507,4,0.538663,15.0067,nan,nan,0.104135,1.71963,1.13497,4.10958,0.235526
+90,137,orb+learned,81,0.991092,False,inliers 19 < 40,68,19,0.279412,0.964362,3,0.0769851,6.13655,nan,nan,0.705229,12.242,0.834501,1.58355,0.0936153
+91,137,learned,30,0.982203,False,too few descriptor matches,23,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+40,138,learned,13,0.988958,False,too few descriptor matches,9,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+89,138,orb+learned,63,0.988918,False,inliers 33 < 40,48,33,0.6875,1.04163,7,0.275276,14.2402,nan,nan,0.173215,2.33517,0.578412,0.49014,0.025521
+90,138,orb+learned,95,0.990265,True,accepted,85,54,0.635294,1.10222,13,0.328516,6.22784,0.0300816,0.622658,0.164273,2.08293,0.782078,0.273272,0.02
+92,138,orb,54,0.982962,False,inliers 39 < 40,51,39,0.764706,0.950775,8,0.484582,18.0631,nan,nan,0.143853,1.7573,1.11282,0.373407,0.02
+90,139,orb+learned,100,0.993746,True,accepted,85,64,0.752941,1.06762,13,0.207182,7.54148,0.00688655,0.139775,0.157136,2.4847,0.411133,0.213973,0.02
+91,139,orb+learned,62,0.989282,False,two-way PnP inconsistent / failed,51,43,0.843137,1.02736,11,0.246944,11.5221,0.0476568,1.08687,0.137683,2.164,0.551459,0.451772,0.0233928
+92,139,orb+learned,83,0.985566,True,accepted,69,53,0.768116,1.00999,11,0.298299,18.5779,0.0111937,0.265499,0.144041,2.09339,0.710069,0.364564,0.02
+90,140,orb+learned,67,0.991535,False,inliers 33 < 40,55,33,0.6,1.09575,8,0.457312,5.51291,nan,nan,0.16487,2.90725,0.775863,0.681558,0.0396375
+91,140,orb+learned,64,0.989477,True,accepted,56,44,0.785714,1.08869,13,0.276999,11.4062,0.00686334,0.0986875,0.151555,2.80846,0.435942,0.566246,0.0320016
+92,140,orb+learned,50,0.98666,False,inliers 21 < 40,40,21,0.525,0.898034,7,0.377558,17.9583,nan,nan,0.142932,2.2729,0.7128,0.761803,0.0398769
+90,141,orb+learned,49,0.986153,False,inliers 23 < 40,40,23,0.575,1.02664,3,0.515971,12.9403,nan,nan,0.307256,5.59663,1.02979,1.72621,0.100951
+91,141,orb+learned,66,0.98993,True,accepted,59,46,0.779661,1.07252,13,0.544283,11.5291,0.0177897,0.336481,0.157262,2.91853,0.926789,0.425976,0.0236855
+92,141,learned,36,0.98685,False,inliers 17 < 40,30,17,0.566667,0.914867,6,0.548873,16.3134,nan,nan,0.119063,0.771764,1.05323,1.3088,0.0664577
+98,141,orb,47,0.967018,False,inliers 20 < 40,34,20,0.588235,0.882776,5,0.851387,57.7437,nan,nan,0.136782,2.68375,1.73294,1.58711,0.0642931
+90,142,learned,25,0.98432,False,too few descriptor matches,20,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+91,142,orb+learned,43,0.989098,False,inliers 21 < 40,38,21,0.552632,1.02275,7,0.872651,12.5016,nan,nan,0.199034,3.82419,1.55098,1.26219,0.0702728
+92,142,orb+learned,36,0.986451,False,too few descriptor matches,29,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+98,142,orb,36,0.970065,False,too few descriptor matches,25,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+4,143,orb,35,0.975653,False,too few descriptor matches,28,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+91,143,orb+learned,40,0.98899,False,inliers 14 < 40,33,14,0.424242,0.619181,6,1.35477,17.9031,nan,nan,0.393435,7.94648,2.30591,1.13425,0.0633606
+92,143,learned,28,0.986621,False,too few descriptor matches,22,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+98,143,orb,49,0.973898,False,inliers 17 < 40,39,17,0.435897,0.870799,6,0.752807,60.056,nan,nan,0.18015,3.62095,1.54254,1.1089,0.0443587
+112,143,learned,21,0.982848,False,too few descriptor matches,21,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+4,144,orb,45,0.981359,False,inliers 13 < 40,35,13,0.371429,0.990662,5,0.902111,7.56831,nan,nan,0.597293,10.5662,2.32035,2.76971,0.115036
+5,144,learned,16,0.99017,False,too few descriptor matches,16,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+91,144,orb+learned,38,0.991541,False,inliers 12 < 40,31,12,0.387097,0.860178,2,0.503952,7.66769,nan,nan,0.839769,17.6646,1.70424,7.86732,0.428828
+98,144,orb,40,0.980356,False,inliers 12 < 40,32,12,0.375,0.864858,3,1.0834,69.5298,nan,nan,0.737382,15.7491,1.81464,4.01693,0.141335
+112,144,learned,18,0.989491,False,too few descriptor matches,13,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+5,145,learned,19,0.990695,False,too few descriptor matches,17,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+90,145,orb,36,0.97957,False,inliers 11 < 40,31,11,0.354839,0.955751,4,1.18909,6.17731,nan,nan,0.633097,14.297,2.95505,6.88706,0.393504
+92,145,orb,34,0.987786,False,too few descriptor matches,26,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+112,145,learned,21,0.992525,False,too few descriptor matches,17,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+113,145,orb+learned,32,0.99066,False,too few descriptor matches,22,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+4,146,orb,37,0.975029,False,inliers 19 < 40,33,19,0.575758,1.08175,7,0.576112,21.938,nan,nan,0.39308,5.07244,1.40916,1.09247,0.0448595
+6,146,learned,20,0.992925,False,too few descriptor matches,15,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+112,146,learned,28,0.99342,False,too few descriptor matches,24,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+113,146,orb+learned,34,0.992884,False,too few descriptor matches,27,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+114,146,orb,45,0.984981,False,inliers 22 < 40,39,22,0.564103,1.10481,6,0.860182,26.5888,nan,nan,0.182959,2.68098,1.83068,0.983011,0.0634973
+6,147,orb+learned,55,0.994376,False,inliers 31 < 40,43,31,0.72093,0.67879,6,0.606311,8.9774,nan,nan,0.359523,4.03431,1.41389,0.625747,0.0230519
+112,147,learned,40,0.995158,False,inliers 17 < 40,33,17,0.515152,1.00158,5,1.07286,5.80087,nan,nan,0.165235,2.36399,2.1827,1.39408,0.0815823
+113,147,orb+learned,46,0.994426,False,inliers 23 < 40,36,23,0.638889,1.17267,9,0.847782,9.23436,nan,nan,0.191703,2.86014,1.73013,0.8608,0.0467846
+114,147,orb,57,0.986142,False,inliers 25 < 40,44,25,0.568182,1.16043,8,0.703986,22.5495,nan,nan,0.221134,3.08815,1.49815,0.806235,0.0482341
+6,148,orb,58,0.991065,True,accepted,48,40,0.833333,0.90766,9,0.404512,5.3972,0.0199366,0.561124,0.398152,4.538,0.887967,0.401692,0.02
+7,148,learned,38,0.991915,False,inliers 17 < 40,34,17,0.5,0.777303,5,0.531959,11.5152,nan,nan,0.375167,4.22193,1.23751,0.47743,0.02
+112,148,learned,26,0.991913,False,too few descriptor matches,18,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+113,148,orb+learned,42,0.995715,False,inliers 16 < 40,34,16,0.470588,0.971381,8,0.831433,6.19931,nan,nan,0.245987,2.61308,1.60989,0.40239,0.0271586
+114,148,orb,48,0.991357,False,inliers 22 < 40,38,22,0.578947,1.09574,4,0.821182,9.42711,nan,nan,0.235737,3.06781,1.6172,1.3774,0.0900134
+6,149,orb,50,0.988328,False,inliers 26 < 40,43,26,0.604651,0.783903,8,0.410102,20.377,nan,nan,0.399625,4.52057,0.726397,0.456016,0.02
+7,149,orb+learned,59,0.993318,False,inliers 37 < 40,55,37,0.672727,0.891256,10,0.442735,4.87805,nan,nan,0.402358,4.66127,0.990602,0.298852,0.02
+113,149,learned,31,0.993265,False,too few descriptor matches,24,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+114,149,orb+learned,45,0.993233,False,inliers 20 < 40,37,20,0.540541,1.00738,9,0.904108,5.04144,nan,nan,0.194873,2.42009,1.75267,0.714198,0.042909
+8,150,learned,46,0.991643,False,inliers 23 < 40,40,23,0.575,0.946247,9,0.522601,4.78747,nan,nan,0.438756,5.21997,1.21878,0.500972,0.0262927
+10,150,orb+learned,74,0.990888,True,accepted,64,52,0.8125,0.967961,11,0.549198,13.8392,0.0246999,0.460579,0.40407,4.58269,1.308,0.221146,0.02
+11,150,orb,88,0.988011,True,accepted,75,58,0.773333,0.942568,10,0.534829,19.987,0.0302466,0.645762,0.385978,4.39582,1.07308,0.238847,0.02
+12,150,orb,84,0.98377,False,redundant (more loops for this keyframe),64,41,0.640625,0.965786,7,0.743393,31.8405,0.0316411,0.393983,0.412675,4.53198,1.24852,0.335668,0.0254461
+114,150,learned,25,0.991527,False,too few descriptor matches,22,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+12,151,orb,99,0.983382,True,accepted,86,65,0.755814,0.966045,12,0.461546,29.3303,0.0102983,0.0864534,0.368191,4.43009,0.864769,0.257653,0.02
+114,151,learned,32,0.991923,False,too few descriptor matches,26,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+115,151,learned,62,0.992027,False,inliers 36 < 40,58,36,0.62069,1.06406,6,1.62917,17.6786,nan,nan,0.516993,4.89998,2.90735,2.41559,0.255148
+116,151,learned,37,0.989637,False,too few descriptor matches,29,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+119,151,orb,88,0.988213,False,PnP-RANSAC failed,74,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+120,151,orb,94,0.986747,False,two-way PnP inconsistent / failed,73,52,0.712329,1.03266,8,2.40315,20.5142,0.129784,1.47274,0.222539,2.52345,4.54742,0.644735,0.054947
+12,152,orb,109,0.985694,False,two-way PnP inconsistent / failed,90,57,0.633333,0.98661,11,0.535153,29.3383,0.0596136,0.62498,0.359325,4.57919,1.21061,0.306579,0.0233556
+13,152,orb,79,0.973691,True,accepted,66,55,0.833333,1.0611,11,0.465395,44.5962,0.0114366,0.12643,0.369472,4.62377,0.842277,0.293003,0.02
+19,152,orb,84,0.980482,True,accepted,66,51,0.772727,1.07995,8,1.69075,17.7701,0.0431298,0.695303,0.355251,4.47782,3.0027,0.545359,0.0356135
+114,152,learned,39,0.991092,False,inliers 18 < 40,31,18,0.580645,1.13353,7,1.21574,23.9303,nan,nan,0.213351,2.78498,2.27142,0.383023,0.0283342
+115,152,learned,58,0.991527,False,inliers 25 < 40,42,25,0.595238,1.03458,8,1.3435,16.7134,nan,nan,0.210391,2.77919,2.57137,0.377558,0.0306566
+116,152,learned,58,0.99011,False,inliers 23 < 40,47,23,0.489362,0.94725,6,1.65764,20.3868,nan,nan,0.301343,4.24968,3.00065,0.425538,0.0379117
+13,153,orb,83,0.978685,True,accepted,74,55,0.743243,1.03587,10,0.671835,45.3182,0.0257724,0.365605,0.377556,4.52568,1.33955,0.30595,0.0200873
+19,153,orb,86,0.984384,True,accepted,69,52,0.753623,1.01682,8,1.53884,18.3888,0.0245205,0.356767,0.363057,4.37956,2.7064,0.505828,0.0331481
+20,153,orb,88,0.988106,False,two-way PnP inconsistent / failed,68,56,0.823529,1.00655,8,1.68111,3.29714,0.0552616,0.842274,0.403028,4.83691,3.06827,0.704021,0.045442
+115,153,learned,55,0.993406,False,inliers 33 < 40,41,33,0.804878,1.16851,12,1.14275,15.3964,nan,nan,0.221132,2.83313,2.23724,0.313143,0.0243444
+116,153,learned,53,0.992558,False,inliers 35 < 40,46,35,0.76087,1.05962,9,1.27277,17.5466,nan,nan,0.226167,2.79199,2.44516,0.382759,0.0342331
+118,153,learned,52,0.991995,False,inliers 20 < 40,40,20,0.5,1.15544,9,1.43964,19.0817,nan,nan,0.251293,2.92576,2.66537,0.573292,0.0496703
+11,154,learned,43,0.992807,False,inliers 25 < 40,35,25,0.714286,1.10626,7,1.27805,20.3221,nan,nan,0.383441,3.92546,2.72776,0.437577,0.0340162
+19,154,orb,119,0.987676,True,accepted,86,66,0.767442,0.998425,9,1.43446,20.1442,0.0447991,0.636255,0.389083,4.47289,2.49971,0.41089,0.0269628
+20,154,orb,97,0.991251,False,two-way PnP inconsistent / failed,69,54,0.782609,0.972291,9,1.52219,4.99789,0.0947746,1.51242,0.411408,4.94386,2.77745,0.758959,0.0495367
+115,154,orb,84,0.992402,True,accepted,64,44,0.6875,0.99565,9,1.0584,14.3011,0.0208583,0.271651,0.23082,3.02187,2.13998,0.233274,0.02
+116,154,learned,70,0.99298,False,inliers 38 < 40,59,38,0.644068,1.15334,12,1.11965,16.1663,nan,nan,0.223792,2.92487,2.19946,0.273288,0.0209928
+117,154,learned,83,0.992934,False,inliers 39 < 40,66,39,0.590909,1.11153,12,1.11912,17.6601,nan,nan,0.229587,2.8222,2.13154,0.259834,0.02
+19,155,orb,123,0.988818,True,accepted,102,88,0.862745,1.00129,11,1.29819,20.2715,0.00926759,0.157722,0.391229,4.47462,2.28572,0.297426,0.02
+117,155,orb,114,0.992997,False,redundant (more loops for this keyframe),98,65,0.663265,1.07293,14,1.00747,17.0759,0.0168234,0.177663,0.225792,2.75627,1.97734,0.2,0.02
+118,155,learned,94,0.994243,False,redundant (more loops for this keyframe),78,50,0.641026,1.0815,15,0.966117,17.0342,0.00534437,0.0693448,0.238305,2.96788,1.81082,0.241861,0.02
+119,155,orb+learned,115,0.994632,True,accepted,94,70,0.744681,1.02994,12,1.0146,16.1792,0.0050427,0.0519753,0.235988,2.8366,1.87431,0.207226,0.02
+120,155,learned,99,0.993935,False,redundant (more loops for this keyframe),90,66,0.733333,0.999313,12,1.187,17.6397,0.0494009,0.569355,0.250823,2.68316,2.17727,0.37446,0.0312752
+19,156,orb,130,0.9897,True,accepted,111,95,0.855856,0.977493,9,1.21715,20.4428,0.00536467,0.0607632,0.381835,4.42088,2.20226,0.298425,0.02
+20,156,learned,111,0.994601,False,two-way PnP inconsistent / failed,85,74,0.870588,0.968013,10,1.27351,4.88589,0.19712,3.12098,0.400592,4.63451,2.3902,0.412046,0.0265036
+119,156,orb+learned,120,0.994408,True,accepted,99,74,0.747475,0.989672,12,0.866366,15.9984,0.0296134,0.314149,0.23642,2.91567,1.62034,0.205757,0.02
+120,156,orb+learned,113,0.993995,False,redundant (more loops for this keyframe),97,73,0.752577,1.05032,11,0.952402,17.6073,0.0252167,0.324501,0.237014,2.85177,1.74574,0.235458,0.02
+20,157,orb+learned,133,0.994002,False,redundant (more loops for this keyframe),94,71,0.755319,0.983877,12,1.24302,5.94371,0.0146332,0.301024,0.397098,4.43582,2.39937,0.369203,0.0238258
+119,157,orb+learned,150,0.994414,True,accepted,129,109,0.844961,1.06364,17,0.758387,15.3326,0.00667897,0.0652102,0.237133,2.84311,1.51133,0.2,0.02
+120,157,orb+learned,146,0.994562,True,accepted,121,96,0.793388,0.985545,15,0.769306,17.0505,0.00472191,0.0555339,0.24747,2.95777,1.4357,0.2,0.02
+20,158,orb+learned,134,0.993844,False,redundant (more loops for this keyframe),102,70,0.686275,1.03482,10,1.28386,7.2645,0.0267236,0.388882,0.401824,4.39479,2.5517,0.390331,0.024266
+119,158,orb+learned,124,0.993965,True,accepted,102,87,0.852941,1.09659,14,0.778837,13.9904,0.015631,0.177449,0.251718,2.97341,1.65326,0.208418,0.02
+120,158,orb+learned,159,0.993854,True,accepted,134,104,0.776119,0.986016,16,0.653716,15.4987,0.0176404,0.186821,0.250124,2.87393,1.33068,0.2,0.02
+19,159,orb,111,0.988106,False,two-way PnP inconsistent / failed,93,64,0.688172,1.04924,10,1.45403,32.955,0.0945213,1.41796,0.412834,4.36402,2.75783,0.428645,0.0272219
+20,159,orb,127,0.991002,True,accepted,102,75,0.735294,1.16951,11,1.37736,17.4746,0.0492899,0.72111,0.416646,4.49531,2.72881,0.470487,0.0292463
+119,159,learned,98,0.992977,False,redundant (more loops for this keyframe),86,59,0.686047,1.04094,14,0.943378,5.85525,0.0148139,0.113392,0.250997,3.06932,2.07173,0.232595,0.02
+120,159,orb+learned,134,0.994215,True,accepted,114,87,0.763158,1.10317,16,0.72841,5.99648,0.00729111,0.0994427,0.251959,2.96298,1.60781,0.2,0.02
+124,159,learned,96,0.994552,False,redundant (more loops for this keyframe),76,52,0.684211,1.0784,14,0.764099,25.0596,0.00914384,0.158566,0.251083,3.01041,1.25119,0.255215,0.02
+121,160,learned,101,0.994712,False,redundant (more loops for this keyframe),85,68,0.8,1.05021,12,0.777288,4.70216,0.00495597,0.0710573,0.259294,3.05344,1.7047,0.2,0.02
+123,160,orb+learned,121,0.994805,True,accepted,104,82,0.788462,0.940495,13,0.496929,13.2267,0.0052253,0.08295,0.255828,3.16568,0.918099,0.2,0.02
+124,160,orb+learned,171,0.997348,True,accepted,142,112,0.788732,0.966936,15,0.53904,11.615,0.00733989,0.144908,0.255041,3.18764,0.874605,0.2,0.02
+125,160,orb,122,0.99233,False,redundant (more loops for this keyframe),98,80,0.816327,0.983443,14,0.670352,12.7352,0.0155365,0.224112,0.25899,3.36184,1.08399,0.202842,0.02
+123,161,orb+learned,134,0.995126,False,redundant (more loops for this keyframe),111,85,0.765766,1.08383,17,0.661032,5.5303,0.00321169,0.0558239,0.243305,3.06836,1.39952,0.2,0.02
+124,161,orb+learned,185,0.997747,True,accepted,165,133,0.806061,1.11833,18,0.537574,5.05766,0.00826341,0.135821,0.247634,3.13385,1.04639,0.2,0.02
+125,161,orb+learned,149,0.994503,True,accepted,118,99,0.838983,0.980446,16,0.493957,4.53384,0.00321391,0.0500858,0.246566,3.25476,0.819224,0.2,0.02
+21,162,learned,71,0.994437,False,inliers 22 < 40,57,22,0.385965,1.02323,5,1.10246,25.156,nan,nan,0.405019,5.38315,2.34428,1.01387,0.0617758
+124,162,orb+learned,122,0.996102,False,redundant (more loops for this keyframe),104,79,0.759615,0.978578,17,0.698929,4.60791,0.0118312,0.121156,0.238426,3.07422,1.47861,0.2,0.02
+125,162,orb+learned,196,0.993447,True,accepted,160,128,0.8,1.01059,17,0.500748,2.20709,0.00734338,0.084357,0.238626,3.17552,0.986176,0.2,0.02
+126,162,orb,132,0.993351,True,accepted,106,86,0.811321,0.966082,17,0.46534,3.48119,0.00488495,0.0961982,0.22719,3.09326,0.794256,0.2,0.02
+22,163,learned,67,0.995151,False,inliers 25 < 40,51,25,0.490196,0.95213,9,1.12452,15.2252,nan,nan,0.330764,3.89812,2.40373,0.550169,0.0322917
+125,163,orb,156,0.995133,False,redundant (more loops for this keyframe),126,92,0.730159,1.0867,16,0.627366,3.62418,0.00466332,0.0408163,0.22615,3.12925,1.37072,0.2,0.02
+126,163,orb+learned,202,0.996317,True,accepted,166,134,0.807229,0.972882,18,0.41868,2.34552,0.00332748,0.0515773,0.218751,3.1186,0.87677,0.2,0.02
+127,163,orb+learned,176,0.995205,True,accepted,135,104,0.77037,1.03168,17,0.409873,3.44875,0.00767138,0.0828419,0.216354,3.10817,0.69021,0.2,0.02
+87,164,learned,104,0.995873,False,redundant (more loops for this keyframe),83,60,0.722892,0.989464,11,0.610686,12.8185,0.0114578,0.284568,0.22915,3.60998,1.1001,0.287033,0.02
+126,164,learned,128,0.996213,False,redundant (more loops for this keyframe),101,66,0.653465,1.05668,15,0.581944,5.09334,0.0204674,0.219561,0.21374,3.07743,1.29996,0.2,0.02
+127,164,orb+learned,219,0.996766,True,accepted,179,146,0.815642,1.07666,19,0.374937,1.5043,0.00705065,0.129246,0.211503,3.10263,0.79255,0.2,0.02
+128,164,orb,185,0.99488,True,accepted,154,119,0.772727,0.999727,18,0.383404,2.92971,0.00422169,0.0934207,0.201459,2.94291,0.65343,0.2,0.02
+129,164,orb,136,0.991463,False,redundant (more loops for this keyframe),104,71,0.682692,1.09269,14,0.587432,2.93188,0.0473937,0.857576,0.189225,2.80201,1.01372,0.269752,0.02
+86,165,orb,157,0.993884,False,redundant (more loops for this keyframe),126,98,0.777778,1.01805,13,0.502767,6.39882,0.00538695,0.0570458,0.226296,3.67583,0.807444,0.217868,0.02
+87,165,orb,167,0.99507,True,accepted,135,112,0.82963,0.968328,14,0.344463,5.59825,0.00828601,0.165433,0.216929,3.5849,0.61621,0.202412,0.02
+88,165,orb,156,0.994339,True,accepted,122,101,0.827869,0.899389,15,0.436542,3.42391,0.00333886,0.0557251,0.217398,3.63074,0.94349,0.2,0.02
+127,165,learned,119,0.99657,False,redundant (more loops for this keyframe),99,66,0.666667,1.1576,15,0.580656,9.24413,0.0213094,0.313088,0.218027,3.22817,1.3179,0.243666,0.02
+128,165,learned,147,0.997564,False,redundant (more loops for this keyframe),115,90,0.782609,1.06322,16,0.377959,6.39608,0.00837802,0.130678,0.201722,3.03782,0.839305,0.209251,0.02
+129,165,learned,140,0.996055,False,redundant (more loops for this keyframe),121,76,0.628099,1.08714,13,0.396935,6.40208,0.0319166,0.60131,0.215751,3.33358,0.683029,0.270223,0.02
+86,166,orb,144,0.993955,True,accepted,115,96,0.834783,0.92369,14,0.251247,6.52701,0.00281358,0.0874883,0.220193,3.7291,0.357531,0.2,0.02
+87,166,orb+learned,162,0.996899,True,accepted,132,108,0.818182,0.862055,15,0.281487,7.21674,0.00245786,0.0537556,0.214007,3.68322,0.645939,0.2,0.02
+88,166,learned,129,0.996212,False,redundant (more loops for this keyframe),100,82,0.82,0.968405,14,0.530243,9.78293,0.00351839,0.089284,0.211707,3.72196,1.1935,0.230694,0.02
+131,166,orb+learned,138,0.996147,False,redundant (more loops for this keyframe),113,73,0.646018,0.983266,12,0.4757,4.18972,0.010584,0.213668,0.194863,3.00445,0.776337,0.242316,0.02
+130,167,orb,74,0.976687,False,inliers 33 < 40,61,33,0.540984,1.16476,10,0.367126,27.8001,nan,nan,0.196431,3.18044,0.841022,0.433477,0.0266211
+131,167,orb+learned,112,0.991096,True,accepted,86,55,0.639535,1.06235,14,0.325458,12.2752,0.0152958,0.256328,0.18284,2.89571,0.617106,0.35884,0.0213737
+132,167,orb+learned,116,0.992689,True,accepted,92,77,0.836957,0.959116,13,0.379999,7.70225,0.0077207,0.129012,0.179637,2.87388,0.592253,0.260608,0.02
+133,167,learned,55,0.988136,False,inliers 32 < 40,41,32,0.780488,0.988192,9,0.495035,10.8503,nan,nan,0.19013,3.07388,0.813288,0.526402,0.0281383
+40,168,orb+learned,58,0.989505,False,inliers 36 < 40,50,36,0.72,0.915014,7,0.665965,6.81939,nan,nan,0.3041,4.8322,1.40821,0.296071,0.02
+41,168,learned,52,0.987357,False,inliers 24 < 40,43,24,0.55814,0.920018,7,0.619187,10.4797,nan,nan,0.30787,4.88077,1.15984,0.432336,0.0217555
+114,168,learned,11,0.984132,False,too few descriptor matches,10,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+131,168,orb,75,0.981953,False,inliers 27 < 40,62,27,0.435484,1.01365,12,0.329149,27.7788,nan,nan,0.194845,3.04286,0.731788,0.531189,0.0310413
+132,168,orb,64,0.981753,False,inliers 22 < 40,47,22,0.468085,1.20262,9,0.336537,22.5908,nan,nan,0.221882,3.49662,0.512037,1.01584,0.058616
+37,169,orb+learned,40,0.990171,False,inliers 27 < 40,38,27,0.710526,0.968364,8,0.917918,3.25067,nan,nan,0.285172,4.70354,2.04388,0.281037,0.02
+40,169,orb,44,0.987835,False,inliers 28 < 40,37,28,0.756757,0.93804,4,0.628317,21.8664,nan,nan,0.294784,4.81612,1.34289,0.50761,0.0236671
+114,169,learned,9,0.989286,False,too few descriptor matches,8,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+122,169,learned,9,0.988898,False,too few descriptor matches,7,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+131,169,orb,46,0.979537,False,inliers 18 < 40,34,18,0.529412,0.732,2,0.314335,42.7679,nan,nan,0.183632,3.07583,0.773085,1.52285,0.0862429
+30,170,learned,41,0.991594,False,inliers 27 < 40,39,27,0.692308,0.92837,9,1.37648,3.95514,nan,nan,0.271008,4.19236,2.94712,0.330481,0.02
+35,170,orb,62,0.986704,False,inliers 26 < 40,46,26,0.565217,1.3017,9,1.25928,15.213,nan,nan,0.284314,4.4656,2.75504,0.390762,0.0299694
+36,170,orb+learned,80,0.99443,True,accepted,65,45,0.692308,1.15772,11,1.06583,4.71213,0.008781,0.325027,0.285124,4.43582,2.36292,0.225977,0.02
+37,170,orb+learned,54,0.993629,False,inliers 27 < 40,41,27,0.658537,1.02868,10,0.923782,14.7224,nan,nan,0.279042,4.48921,2.03162,0.309761,0.02
+32,171,learned,37,0.988784,False,inliers 19 < 40,30,19,0.633333,0.941301,5,1.32416,5.85772,nan,nan,0.276626,4.43084,2.82947,0.42683,0.0212896
+35,171,orb+learned,74,0.990795,False,inliers 36 < 40,55,36,0.654545,1.19129,9,1.26909,7.21799,nan,nan,0.278083,4.41467,2.75857,0.316527,0.0249212
+36,171,orb+learned,84,0.994518,False,inliers 30 < 40,57,30,0.526316,1.30288,7,1.06691,16.1635,nan,nan,0.270992,4.70337,2.31074,0.558145,0.0407595
+37,171,orb,60,0.988615,False,inliers 28 < 40,41,28,0.682927,1.03063,5,0.889103,30.0774,nan,nan,0.291883,4.80229,1.92646,0.421997,0.0223163
+31,172,learned,54,0.987268,False,inliers 36 < 40,44,36,0.818182,0.943526,5,1.24083,37.5184,nan,nan,0.280738,4.52087,2.49389,0.352524,0.02
+32,172,learned,33,0.988243,False,too few descriptor matches,25,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+35,172,orb,74,0.986661,False,inliers 26 < 40,54,26,0.481481,0.992574,8,1.17413,18.6934,nan,nan,0.311913,4.53867,2.56674,0.287175,0.020952
+36,172,orb+learned,60,0.990228,False,inliers 22 < 40,41,22,0.536585,1.03452,6,1.02171,31.7193,nan,nan,0.285425,4.42368,2.14146,0.346787,0.026724
+37,172,orb,57,0.986387,False,inliers 35 < 40,46,35,0.76087,0.954455,5,0.864629,45.8385,nan,nan,0.282115,4.46965,1.75446,0.375049,0.02
+32,173,orb+learned,49,0.986689,False,inliers 22 < 40,39,22,0.564103,0.995236,5,1.07657,29.135,nan,nan,0.307595,4.2106,2.24606,0.53131,0.0209345
+34,173,learned,16,0.98741,False,too few descriptor matches,13,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+35,173,orb,59,0.984272,False,inliers 34 < 40,52,34,0.653846,1.05132,8,0.964428,25.6512,nan,nan,0.317623,4.35024,2.11281,0.27195,0.02
+36,173,orb+learned,52,0.987593,False,inliers 31 < 40,43,31,0.72093,0.942663,5,0.826371,39.296,nan,nan,0.296353,4.23101,1.70606,0.31991,0.02
+31,174,learned,27,0.985569,False,too few descriptor matches,25,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+32,174,learned,31,0.986301,False,too few descriptor matches,26,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+34,174,learned,29,0.988221,False,too few descriptor matches,26,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+35,174,orb,45,0.980628,False,inliers 18 < 40,35,18,0.514286,0.857106,7,0.742476,32.417,nan,nan,0.330799,4.40503,1.6524,0.314962,0.02
+36,174,orb,38,0.984557,False,too few descriptor matches,28,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+37,174,orb,34,0.984765,False,too few descriptor matches,26,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+32,175,orb+learned,35,0.98697,False,inliers 9 < 40,31,9,0.290323,0.885118,4,0.617412,35.9422,nan,nan,0.310913,3.7144,1.29412,0.602946,0.02
+33,175,learned,25,0.98825,False,too few descriptor matches,21,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+34,175,orb+learned,32,0.991979,False,too few descriptor matches,27,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+35,175,orb,52,0.984112,False,inliers 13 < 40,40,13,0.325,1.00342,5,0.397469,31.8838,nan,nan,0.357755,4.11835,1.0331,0.412545,0.0273991
+32,176,learned,32,0.985228,False,too few descriptor matches,25,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+33,176,learned,31,0.988585,False,too few descriptor matches,28,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+34,176,orb+learned,39,0.993262,False,inliers 16 < 40,35,16,0.457143,0.995272,7,0.276252,15.8177,nan,nan,0.328562,4.44084,0.675202,0.581951,0.02
+35,176,orb,63,0.984588,False,inliers 22 < 40,50,22,0.44,1.12148,8,0.137227,29.9483,nan,nan,0.334428,4.28191,0.501815,0.311534,0.02
+36,176,orb,33,0.983366,False,too few descriptor matches,25,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+32,177,learned,18,0.986784,False,too few descriptor matches,16,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+33,177,learned,31,0.989871,False,too few descriptor matches,29,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+34,177,orb+learned,34,0.996364,False,inliers 13 < 40,31,13,0.419355,0.744332,6,0.39961,8.61733,nan,nan,0.381779,4.97382,0.993571,0.912351,0.0252013
+35,177,orb,50,0.978775,False,inliers 13 < 40,30,13,0.433333,0.946528,6,0.442591,23.0321,nan,nan,0.364111,4.38546,1.03122,0.407304,0.02
+129,177,orb,41,0.939281,False,too few descriptor matches,20,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+16,178,orb,25,0.964938,False,too few descriptor matches,14,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+32,178,learned,24,0.988688,False,too few descriptor matches,17,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+33,178,learned,12,0.991165,False,too few descriptor matches,7,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+34,178,learned,22,0.996095,False,too few descriptor matches,16,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+35,178,orb,46,0.9816,False,too few descriptor matches,28,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+36,178,orb,33,0.983397,False,too few descriptor matches,21,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+32,179,learned,16,0.988099,False,too few descriptor matches,12,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+33,179,learned,3,0.988247,False,too few descriptor matches,3,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+34,179,learned,6,0.99321,False,too few descriptor matches,6,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+35,179,orb,32,0.98135,False,too few descriptor matches,21,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+98,179,orb,28,0.959628,False,too few descriptor matches,14,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+128,179,orb,25,0.946344,False,too few descriptor matches,13,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+34,180,learned,3,0.98428,False,too few descriptor matches,3,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+35,180,orb+learned,37,0.985008,False,too few descriptor matches,24,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+36,180,learned,19,0.982812,False,too few descriptor matches,14,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+141,180,orb,26,0.95909,False,too few descriptor matches,14,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+34,181,learned,0,0.978116,False,too few descriptor matches,0,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+35,181,orb+learned,34,0.986454,False,too few descriptor matches,25,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+36,181,learned,23,0.982212,False,too few descriptor matches,19,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+98,181,orb,32,0.962401,False,too few descriptor matches,25,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+35,182,orb+learned,30,0.981704,False,too few descriptor matches,19,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+36,182,orb+learned,30,0.973835,False,too few descriptor matches,20,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+105,182,learned,9,0.964596,False,too few descriptor matches,6,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+34,183,learned,2,0.965872,False,too few descriptor matches,2,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+35,183,learned,24,0.97762,False,too few descriptor matches,20,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+36,183,learned,17,0.970313,False,too few descriptor matches,10,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+98,183,orb,27,0.954206,False,too few descriptor matches,20,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+20,184,orb,25,0.945736,False,too few descriptor matches,12,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+35,184,learned,17,0.975975,False,too few descriptor matches,16,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+36,184,orb+learned,25,0.968847,False,too few descriptor matches,20,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+105,184,learned,8,0.961218,False,too few descriptor matches,8,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+130,184,orb,26,0.932589,False,too few descriptor matches,16,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+35,185,orb+learned,25,0.975937,False,too few descriptor matches,20,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+36,185,learned,24,0.970022,False,too few descriptor matches,18,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+105,185,learned,9,0.965273,False,too few descriptor matches,4,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+143,185,orb,33,0.948062,False,too few descriptor matches,21,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+144,185,orb,26,0.950672,False,too few descriptor matches,20,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+35,186,learned,28,0.971741,False,too few descriptor matches,21,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+36,186,orb+learned,35,0.966025,False,too few descriptor matches,25,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+98,186,orb,31,0.957329,False,too few descriptor matches,24,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+105,186,learned,16,0.965309,False,too few descriptor matches,13,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+143,186,orb,34,0.944194,False,too few descriptor matches,24,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+29,187,learned,16,0.966594,False,too few descriptor matches,12,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+35,187,learned,23,0.978198,False,too few descriptor matches,15,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+36,187,learned,20,0.973547,False,too few descriptor matches,18,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+110,187,orb,27,0.95376,False,too few descriptor matches,22,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+143,187,orb,30,0.949837,False,too few descriptor matches,23,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+29,188,learned,13,0.977808,False,too few descriptor matches,7,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+35,188,learned,12,0.982702,False,too few descriptor matches,9,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+36,188,learned,14,0.980737,False,too few descriptor matches,10,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+143,188,orb,31,0.960401,False,too few descriptor matches,23,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+144,188,orb,27,0.962097,False,too few descriptor matches,22,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+146,188,orb,37,0.964275,False,inliers 16 < 40,30,16,0.533333,1.07107,3,2.29404,24.0572,nan,nan,0.0865768,1.638,4.42169,3.57984,0.182323
+23,189,orb,35,0.961693,False,too few descriptor matches,22,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+34,189,learned,0,0.976457,False,too few descriptor matches,0,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+35,189,learned,15,0.975013,False,too few descriptor matches,11,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+36,189,learned,12,0.97369,False,too few descriptor matches,10,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+89,189,orb,35,0.95991,False,too few descriptor matches,20,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+118,189,orb,40,0.959296,False,too few descriptor matches,27,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+20,190,orb,54,0.93614,False,too few descriptor matches,29,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+21,190,orb,62,0.938373,False,inliers 20 < 40,36,20,0.555556,1.03249,4,2.78345,29.7802,nan,nan,0.5868,5.17273,5.12733,1.6919,0.109257
+22,190,orb,66,0.94173,False,inliers 29 < 40,41,29,0.707317,1.09373,5,2.7615,14.0427,nan,nan,0.578712,5.33662,5.26841,1.1971,0.0808259
+33,190,learned,2,0.964938,False,too few descriptor matches,2,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+34,190,learned,2,0.971063,False,too few descriptor matches,2,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+60,190,learned,9,0.964421,False,too few descriptor matches,8,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+20,191,orb,63,0.923237,False,inliers 28 < 40,45,28,0.622222,1.07711,5,2.75168,31.5525,nan,nan,0.303976,2.98841,5.15789,1.90272,0.122286
+21,191,orb,68,0.923686,False,inliers 27 < 40,50,27,0.54,0.919947,3,2.74078,16.3024,nan,nan,0.445331,3.56676,5.2662,1.6598,0.107669
+33,191,learned,1,0.950513,False,too few descriptor matches,1,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+34,191,learned,0,0.954732,False,too few descriptor matches,0,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+60,191,learned,8,0.948479,False,too few descriptor matches,8,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+157,191,orb,71,0.92692,False,coverage 4 cells < 6,50,41,0.82,1.0755,4,1.55112,25.1563,nan,nan,0.144062,0.768791,3.01041,1.20001,0.0990372
+20,192,orb,94,0.929352,False,two-way PnP inconsistent / failed,70,52,0.742857,1.08163,6,2.50588,24.6482,0.552861,8.24944,0.379147,3.64705,4.73692,1.56857,0.099902
+56,192,learned,12,0.942752,False,too few descriptor matches,10,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+57,192,learned,6,0.942669,False,too few descriptor matches,5,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+60,192,learned,9,0.943419,False,too few descriptor matches,7,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+157,192,orb,73,0.930931,False,two-way PnP inconsistent / failed,50,41,0.82,0.946276,6,1.32353,18.9857,0.0655046,0.884867,0.138363,1.10733,2.58506,0.961018,0.0803866
+158,192,orb,76,0.929025,False,two-way PnP inconsistent / failed,46,44,0.956522,0.901717,6,1.35611,17.5465,0.14231,1.94228,0.136124,0.943299,2.6939,0.920939,0.0758304
+20,193,orb,95,0.961368,False,two-way PnP inconsistent / failed,69,52,0.753623,1.10615,6,2.21991,25.8715,0.0538535,0.852657,0.325151,3.18038,4.13922,1.31754,0.085611
+115,193,learned,35,0.968172,False,too few descriptor matches,26,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+116,193,learned,34,0.971972,False,too few descriptor matches,27,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+117,193,learned,49,0.969855,False,inliers 22 < 40,31,22,0.709677,0.946264,6,0.655296,3.60397,nan,nan,0.227293,2.56883,1.43029,0.903333,0.0922267
+155,193,orb,80,0.963465,False,coverage 5 cells < 6,70,51,0.728571,0.907716,5,1.2149,21.1797,nan,nan,0.158529,1.66206,2.2982,1.02176,0.0907558
+157,193,orb,90,0.963993,False,two-way PnP inconsistent / failed,72,59,0.819444,0.996441,7,1.00906,18.815,0.159968,1.95566,0.0483795,0.233986,1.9657,0.569937,0.0476982
+20,194,orb,83,0.977456,False,inliers 34 < 40,57,34,0.596491,1.15126,6,1.90315,32.102,nan,nan,0.349888,3.2197,3.48641,1.22277,0.0848331
+115,194,learned,56,0.98709,False,inliers 28 < 40,45,28,0.622222,1.10543,8,1.0081,13.3084,nan,nan,0.207774,2.66167,2.17702,0.323395,0.0279242
+116,194,learned,77,0.989083,False,inliers 33 < 40,66,33,0.5,1.09149,8,0.861453,12.466,nan,nan,0.190842,2.32036,1.83957,0.324083,0.029163
+117,194,orb+learned,104,0.988206,True,accepted,79,42,0.531646,1.10344,10,0.710493,11.1228,0.0472111,0.584355,0.222104,2.6636,1.46788,0.248366,0.0215725
+156,194,orb,91,0.979406,True,accepted,69,50,0.724638,1.02974,9,0.719153,25.7871,0.028328,0.395157,0.0567462,0.295869,1.37197,0.357787,0.029426
+114,195,learned,29,0.988064,False,too few descriptor matches,24,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+115,195,learned,32,0.988452,False,too few descriptor matches,24,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+116,195,learned,32,0.989867,False,too few descriptor matches,25,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+117,195,orb,47,0.987687,False,inliers 16 < 40,33,16,0.484848,0.885718,6,0.714861,24.7881,nan,nan,0.266968,3.59464,1.54436,0.489365,0.0359148
+142,195,orb,45,0.965625,False,inliers 18 < 40,33,18,0.545455,1.05878,4,1.15444,25.7271,nan,nan,0.427354,6.07518,2.47825,4.83709,0.226027
+145,195,orb,55,0.975115,False,inliers 26 < 40,39,26,0.666667,1.03616,8,0.845724,15.0819,nan,nan,0.0649679,0.247496,1.69785,0.675796,0.0336516
+113,196,learned,32,0.993482,False,too few descriptor matches,24,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+114,196,learned,40,0.99376,False,inliers 19 < 40,35,19,0.542857,0.89423,9,1.04123,20.5469,nan,nan,0.227442,3.25012,2.27033,0.335989,0.02
+115,196,learned,57,0.992206,False,inliers 31 < 40,45,31,0.688889,1.01838,13,0.925616,27.9427,nan,nan,0.227213,3.10062,2.01258,0.267241,0.02
+116,196,orb,58,0.991196,False,inliers 24 < 40,50,24,0.48,1.13045,13,0.865118,26.0619,nan,nan,0.220461,2.90937,1.86871,0.332522,0.0216287
+117,196,orb,67,0.98978,False,inliers 33 < 40,55,33,0.6,1.11017,10,0.775959,24.4958,nan,nan,0.226869,2.95637,1.6416,0.32479,0.0213636
+118,196,orb,79,0.989515,True,accepted,62,43,0.693548,0.961296,12,0.755017,24.5514,0.0107008,0.179979,0.223199,3.04238,1.51542,0.249988,0.02
+6,197,learned,30,0.992384,False,too few descriptor matches,23,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+117,197,orb,50,0.983365,False,inliers 14 < 40,32,14,0.4375,1.15175,5,0.965048,29.6749,nan,nan,0.21915,2.47279,1.90108,0.700343,0.0452928
+145,197,orb,56,0.992164,False,inliers 26 < 40,36,26,0.722222,1.08244,8,0.503688,11.4106,nan,nan,0.0425624,0.952654,1.01456,0.752029,0.0362274
+146,197,orb+learned,63,0.993396,False,inliers 26 < 40,44,26,0.590909,1.00307,9,0.548533,2.90288,nan,nan,0.0459706,0.563468,1.08259,0.554723,0.0273406
+147,197,learned,48,0.992326,False,inliers 17 < 40,30,17,0.566667,1.04417,7,0.725275,3.60421,nan,nan,0.0586866,0.324997,1.46116,0.884705,0.0425274
+6,198,learned,8,0.966165,False,too few descriptor matches,6,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+7,198,learned,4,0.966516,False,too few descriptor matches,2,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+113,198,learned,13,0.96703,False,too few descriptor matches,9,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+145,198,orb,26,0.959849,False,too few descriptor matches,20,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+146,198,orb,28,0.963459,False,too few descriptor matches,23,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+0,199,learned,2,0.914288,False,too few descriptor matches,1,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+2,199,learned,2,0.913876,False,too few descriptor matches,1,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+7,199,learned,3,0.914516,False,too few descriptor matches,2,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+146,199,orb,26,0.905399,False,too few descriptor matches,16,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+0,200,learned,1,0.914139,False,too few descriptor matches,1,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+2,200,learned,3,0.913718,False,too few descriptor matches,3,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+7,200,learned,4,0.914492,False,too few descriptor matches,3,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+145,200,orb,25,0.900158,False,too few descriptor matches,15,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan
+146,200,orb,28,0.904736,False,too few descriptor matches,16,0,0,nan,0,nan,nan,nan,nan,nan,nan,nan,nan,nan

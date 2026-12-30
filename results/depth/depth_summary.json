@@ -1,0 +1,31 @@
+{
+  "model": "depth-anything/Depth-Anything-V2-Base-hf",
+  "device": "cuda",
+  "keyframes": 201,
+  "calibrated": 195,
+  "net_ms_per_image": 119.96573120800417,
+  "stage_time_s": 57.86450529098511,
+  "median_stereo_points": 359.0,
+  "median_inlier_ratio": 0.860655737704918,
+  "median_rmse_px": 0.3931603309439236,
+  "median_sigma_d_px": 0.4898951422393638,
+  "median_cv_rel_depth_err": 0.019077646262895646,
+  "median_z_limit_m": 6.0,
+  "median_valid_pixel_fraction": 0.9400820035460993,
+  "total_cloud_points": 7254442,
+  "config": {
+    "model": "depth-anything/Depth-Anything-V2-Base-hf",
+    "device": "auto",
+    "input_short_side": 518,
+    "ransac_thresh_px": 1.0,
+    "ransac_iterations": 300,
+    "min_calib_points": 60,
+    "min_inlier_ratio": 0.5,
+    "min_depth": 0.3,
+    "max_depth": 6.0,
+    "max_rel_depth_std": 0.1,
+    "edge_log_threshold": 0.05,
+    "border_px": 8,
+    "pixel_stride": 3
+  }
+}

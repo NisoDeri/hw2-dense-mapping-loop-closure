@@ -1,0 +1,44 @@
+[
+  {
+    "model": "affine disparity  d = a r + b (chosen)",
+    "keyframes": 199,
+    "median_rel_err": 0.01893482087553133,
+    "mean_rel_err": 0.022480169762713286,
+    "p90_rel_err": 0.03870995132374147
+  },
+  {
+    "model": "scale-only disparity  d = a r",
+    "keyframes": 199,
+    "median_rel_err": 0.21073516659272257,
+    "mean_rel_err": 0.2584279910890664,
+    "p90_rel_err": 0.4851210555361365
+  },
+  {
+    "model": "quadratic disparity  d = a r^2 + b r + c",
+    "keyframes": 199,
+    "median_rel_err": 0.01776043226290132,
+    "mean_rel_err": 0.02016272648305053,
+    "p90_rel_err": 0.034086837055555756
+  },
+  {
+    "model": "affine depth  Z = a / r + b",
+    "keyframes": 199,
+    "median_rel_err": 0.036217289781542816,
+    "mean_rel_err": 0.0923449677845279,
+    "p90_rel_err": 0.15995009942095734
+  },
+  {
+    "model": "metric-indoor network, raw [m]",
+    "keyframes": 50,
+    "median_rel_err": 0.12090084837008808,
+    "mean_rel_err": 0.14050544912581692,
+    "p90_rel_err": 0.25874756408456423
+  },
+  {
+    "model": "metric-indoor network, scale-only  Z = s D",
+    "keyframes": 50,
+    "median_rel_err": 0.029738530431952948,
+    "mean_rel_err": 0.048836403682515586,
+    "p90_rel_err": 0.10359709733892902
+  }
+]

@@ -1,0 +1,79 @@
+{
+  "keyframes": 201,
+  "candidates": 800,
+  "accepted": 65,
+  "rejected": 735,
+  "outcomes": {
+    "too few descriptor matches": 451,
+    "inliers": 218,
+    "accepted": 65,
+    "two-way PnP inconsistent / failed": 26,
+    "PnP-RANSAC failed": 4,
+    "RMSE  px": 2,
+    "implausible relative motion": 1,
+    "redundant": 31,
+    "coverage  cells": 2
+  },
+  "by_retrieval": {
+    "orb": {
+      "candidates": 241,
+      "accepted": 24
+    },
+    "learned": {
+      "candidates": 406,
+      "accepted": 0
+    },
+    "orb+learned": {
+      "candidates": 153,
+      "accepted": 41
+    }
+  },
+  "accepted_stats": {
+    "median_inliers": 70.0,
+    "median_inlier_ratio": 0.7727272727272727,
+    "median_rmse_px": 1.0029584614345017,
+    "median_time_span_s": 29.549999999999997,
+    "max_time_span_s": 101.7,
+    "median_vio_discrepancy_m": 0.21739805004362017,
+    "median_vio_discrepancy_deg": 2.9185297915614274,
+    "max_vio_discrepancy_m": 0.41664601900989295,
+    "median_sigma_rot_deg": 0.2486408440099202,
+    "median_sigma_trans_m": 0.02
+  },
+  "drift_rate_estimate": {
+    "q_rot_deg_per_sqrt_s": 0.2651233777339515,
+    "q_trans_m_per_sqrt_s": 0.020040422121824632,
+    "n_loops": 65
+  },
+  "time_s": {
+    "retrieval": 9.915622472763062,
+    "total": 15.211500406265259
+  },
+  "config": {
+    "min_time_gap_s": 15.0,
+    "orb_top_k": 3,
+    "min_orb_score": 25,
+    "learned_top_k": 3,
+    "min_learned_sim": 0.8,
+    "ratio": 0.8,
+    "max_hamming": 64,
+    "min_matches": 30,
+    "pnp_reproj_err": 2.0,
+    "pnp_iterations": 1000,
+    "pnp_confidence": 0.999,
+    "min_inliers": 40,
+    "min_inlier_ratio": 0.3,
+    "max_rmse_px": 1.2,
+    "min_coverage_cells": 6,
+    "max_translation_m": 3.0,
+    "max_rotation_deg": 60.0,
+    "max_two_way_trans_m": 0.05,
+    "max_two_way_rot_deg": 1.0,
+    "max_drift_trans_m": 1.0,
+    "max_drift_rot_deg": 10.0,
+    "max_loops_per_keyframe": 2,
+    "cov_inflation": 3.0,
+    "sigma_rot_floor_deg": 0.2,
+    "sigma_trans_floor_m": 0.02
+  }
+}

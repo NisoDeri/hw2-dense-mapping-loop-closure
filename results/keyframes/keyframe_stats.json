@@ -1,0 +1,16 @@
+{
+  "num_keyframes": 201,
+  "reasons": {
+    "time": 11,
+    "rotation": 53,
+    "translation": 136
+  },
+  "mean_interval_s": 0.72625,
+  "max_interval_s": 2.0000000000000036,
+  "criterion": {
+    "max_translation_m": 0.3,
+    "max_rotation_deg": 15.0,
+    "max_interval_s": 2.0,
+    "require_tracking": true
+  }
+}
