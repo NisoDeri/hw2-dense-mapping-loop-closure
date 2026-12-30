@@ -127,6 +127,18 @@ def cmd_slam_evaluate(args):
     run_evaluation(ds, cfg, args.out, cache=getattr(args, "cache", "cache"))
 
 
+def cmd_slam_view(args, record=False):
+    """HW2 interactive viewer (or headless video / screenshots) of the saved results."""
+    from slam.viewer import SlamViewer
+    cfg = load_config(args.config, args.set)
+    ds = _dataset(args, cfg)
+    v = SlamViewer(ds, cfg, results=args.out, cache=args.cache, show_gt=not args.no_gt)
+    if record:
+        v.record(args.video, every=args.every, fps=args.fps)
+    else:
+        v.show()
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     sub = ap.add_subparsers(dest="cmd", required=True)
@@ -147,8 +159,15 @@ def main():
     a.add_argument("--evaluate", action="store_true", help="run slam-evaluate afterwards")
     a = sub.add_parser("slam-evaluate", help="HW2: GT evaluation of both trajectories + map comparison"); _common(a)
     a.add_argument("--cache", default="cache")
+    a = sub.add_parser("slam-view", help="HW2 interactive viewer of the saved results"); _common(a)
+    a.add_argument("--cache", default="cache"); a.add_argument("--no-gt", action="store_true")
+    a = sub.add_parser("slam-record", help="HW2 viewer rendered to a video file"); _common(a)
+    a.add_argument("--cache", default="cache"); a.add_argument("--no-gt", action="store_true")
+    a.add_argument("--video", default="results/media/slam_viewer.mp4")
+    a.add_argument("--every", type=int, default=6, help="render every N-th frame")
+    a.add_argument("--fps", type=int, default=12)
     args = ap.parse_args()
-    {"slam": cmd_slam, "slam-evaluate": cmd_slam_evaluate, "run": cmd_run, "evaluate": cmd_evaluate, "view": cmd_view, "record": lambda a: cmd_view(a, record=True)}[args.cmd](args)
+    {"slam-view": cmd_slam_view, "slam-record": lambda a: cmd_slam_view(a, record=True), "slam": cmd_slam, "slam-evaluate": cmd_slam_evaluate, "run": cmd_run, "evaluate": cmd_evaluate, "view": cmd_view, "record": lambda a: cmd_view(a, record=True)}[args.cmd](args)
 
 
 if __name__ == "__main__":
